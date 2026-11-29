@@ -1,0 +1,85 @@
+{
+  "n": 4,
+  "complete": true,
+  "rows": [
+    {
+      "name": "n4-1",
+      "n": 4,
+      "graph6": "C]",
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "edges": 4,
+      "edge_curvatures": {
+        "1": 4
+      },
+      "Scal_by_vertex": [
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "S": "8",
+      "d": 0,
+      "dstar": 0,
+      "star_Eulerian_QLCs": 1,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "1": 2,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "1": 2,
+            "2": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "2": 1,
+            "0": 2,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "0": 2,
+            "2": 1
+          }
+        }
+      ]
+    }
+  ]
+}

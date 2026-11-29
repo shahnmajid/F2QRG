@@ -1,0 +1,8091 @@
+{
+  "n": 7,
+  "complete": true,
+  "rows": [
+    {
+      "name": "n7-1",
+      "n": 7,
+      "graph6": "F?B~w",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        6,
+        6
+      ],
+      "edges": 11,
+      "edge_curvatures": {
+        "1/2": 10,
+        "7/6": 1
+      },
+      "Scal_by_vertex": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "11/3",
+        "11/3"
+      ],
+      "S": "37/3",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "5": 1,
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-2",
+      "n": 7,
+      "graph6": "F?`vw",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        6
+      ],
+      "edges": 10,
+      "edge_curvatures": {
+        "1/2": 3,
+        "1/6": 2,
+        "3/2": 1,
+        "3/4": 3,
+        "7/12": 1
+      },
+      "Scal_by_vertex": [
+        "5/3",
+        "5/4",
+        "5/4",
+        "5/4",
+        "5/3",
+        "17/6",
+        "29/12"
+      ],
+      "S": "37/3",
+      "d": 4,
+      "dstar": 2,
+      "star_Eulerian_QLCs": 4,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": 0,
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "6": 1,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "2": 1,
+            "3": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "1": 1,
+            "3": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "1": 1,
+            "2": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/12",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "0": 2,
+            "4": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-3",
+      "n": 7,
+      "graph6": "F?bro",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "edges": 9,
+      "edge_curvatures": {
+        "0": 2,
+        "1/2": 7
+      },
+      "Scal_by_vertex": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1/2",
+        "3/2",
+        "3/2"
+      ],
+      "S": "7",
+      "d": 0,
+      "dstar": 0,
+      "star_Eulerian_QLCs": 1,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "5": -1,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "4": 0,
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "2": 1,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "5": 0,
+            "2": 1,
+            "3": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "1": 1,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "1": 1,
+            "3": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": 0,
+            "1": 1,
+            "2": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-4",
+      "n": 7,
+      "graph6": "F?ov_",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "edges": 8,
+      "edge_curvatures": {
+        "0": 4,
+        "1": 4
+      },
+      "Scal_by_vertex": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "0"
+      ],
+      "S": "8",
+      "d": 0,
+      "dstar": 0,
+      "star_Eulerian_QLCs": 1,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "1": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": -1,
+            "1": 0,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "0": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": -1,
+            "0": 0,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "3": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": -1,
+            "0": 2,
+            "1": 2,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": -1,
+            "0": 2,
+            "1": 2,
+            "2": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-5",
+      "n": 7,
+      "graph6": "F?qrg",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "edges": 9,
+      "edge_curvatures": {
+        "-1/4": 2,
+        "1/2": 2,
+        "3/4": 5
+      },
+      "Scal_by_vertex": [
+        "1/4",
+        "1/4",
+        "3/2",
+        "3/2",
+        "1",
+        "2",
+        "2"
+      ],
+      "S": "17/2",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "1": 2,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "4": -1,
+            "2": 2,
+            "3": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "0": 2,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": -1,
+            "2": 2,
+            "3": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "1": 2,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "2": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": 0,
+            "1": 2,
+            "2": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "2": 0,
+            "3": 0,
+            "0": -1,
+            "1": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-6",
+      "n": 7,
+      "graph6": "F?o~w",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        6
+      ],
+      "edges": 11,
+      "edge_curvatures": {
+        "1/2": 4,
+        "1/4": 1,
+        "2/3": 2,
+        "3/4": 4
+      },
+      "Scal_by_vertex": [
+        "5/4",
+        "5/4",
+        "5/4",
+        "5/4",
+        "29/12",
+        "29/12",
+        "10/3"
+      ],
+      "S": "79/6",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 1,
+            "1": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": 0,
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "2": 2,
+            "3": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "1": 2,
+            "3": 1,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "6": 1,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "1": 2,
+            "2": 1,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "0": -1,
+            "1": -1,
+            "2": 1,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "5": 1,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "2": 0,
+            "3": 0,
+            "4": 1,
+            "0": 2,
+            "1": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-7",
+      "n": 7,
+      "graph6": "F?zPw",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "edges": 10,
+      "edge_curvatures": {
+        "1/2": 10
+      },
+      "Scal_by_vertex": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "2"
+      ],
+      "S": "10",
+      "d": 4,
+      "dstar": 2,
+      "star_Eulerian_QLCs": 4,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "5": 0,
+            "1": 1,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "4": 0,
+            "1": 1,
+            "3": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 0,
+            "0": 1,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "4": 0,
+            "0": 1,
+            "3": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "6": 0,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "4": 0,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "5": 0,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "2": 0,
+            "0": -1,
+            "1": -1,
+            "3": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "3": 0,
+            "0": -1,
+            "1": -1,
+            "2": 1,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-8",
+      "n": 7,
+      "graph6": "FCOfw",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        6
+      ],
+      "edges": 9,
+      "edge_curvatures": {
+        "1/6": 6,
+        "3/2": 3
+      },
+      "Scal_by_vertex": [
+        "5/3",
+        "5/3",
+        "5/3",
+        "5/3",
+        "5/3",
+        "5/3",
+        "1"
+      ],
+      "S": "11",
+      "d": 6,
+      "dstar": 3,
+      "star_Eulerian_QLCs": 8,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "1": 2,
+            "2": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "0": 2,
+            "2": 2,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 2,
+            "2": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "1": 0,
+            "0": 2,
+            "2": 2,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "2": 0,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-9",
+      "n": 7,
+      "graph6": "FCQbo",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "edges": 8,
+      "edge_curvatures": {
+        "-1/4": 2,
+        "1/2": 5,
+        "3/2": 1
+      },
+      "Scal_by_vertex": [
+        "1",
+        "2",
+        "1/4",
+        "1/4",
+        "2",
+        "1",
+        "1/2"
+      ],
+      "S": "7",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": -1,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 2,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 2,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": -1,
+            "1": 2,
+            "3": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": -1,
+            "1": 2,
+            "2": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "1": 0,
+            "2": 2,
+            "3": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-10",
+      "n": 7,
+      "graph6": "FCR`w",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "edges": 9,
+      "edge_curvatures": {
+        "1": 2,
+        "1/2": 2,
+        "1/4": 4,
+        "3/4": 1
+      },
+      "Scal_by_vertex": [
+        "5/4",
+        "5/4",
+        "1",
+        "5/4",
+        "5/4",
+        "7/4",
+        "7/4"
+      ],
+      "S": "19/2",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": -1,
+            "1": 2,
+            "2": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "4": -1,
+            "0": 2,
+            "2": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": -1,
+            "2": 1,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "1": -1,
+            "2": 1,
+            "3": 2,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "2": 0,
+            "0": -1,
+            "1": -1,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-11",
+      "n": 7,
+      "graph6": "FCQrW",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "edges": 9,
+      "edge_curvatures": {
+        "-1/4": 1,
+        "1/2": 6,
+        "3/2": 2
+      },
+      "Scal_by_vertex": [
+        "2",
+        "2",
+        "1",
+        "2",
+        "2",
+        "5/4",
+        "5/4"
+      ],
+      "S": "23/2",
+      "d": 6,
+      "dstar": 3,
+      "star_Eulerian_QLCs": 8,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 0,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "2": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "1": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "1": 0,
+            "2": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "2": 0,
+            "0": -1,
+            "1": 2,
+            "3": -1,
+            "4": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-12",
+      "n": 7,
+      "graph6": "FCp`_",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "edges": 7,
+      "edge_curvatures": {
+        "0": 7
+      },
+      "Scal_by_vertex": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "S": "0",
+      "d": 0,
+      "dstar": 0,
+      "star_Eulerian_QLCs": 1,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "4": -1,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "1": 2,
+            "3": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "0": 2,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "2": 2,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "1": 2,
+            "6": -1
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "3": 2,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": -1,
+            "2": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-13",
+      "n": 7,
+      "graph6": "FCqnw",
+      "degrees": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        6
+      ],
+      "edges": 12,
+      "edge_curvatures": {
+        "1/2": 3,
+        "3/4": 9
+      },
+      "Scal_by_vertex": [
+        "3",
+        "5/4",
+        "5/4",
+        "5/4",
+        "3",
+        "3",
+        "15/4"
+      ],
+      "S": "33/2",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "6": 0,
+            "4": -1,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "5": 0,
+            "6": 0,
+            "1": 1,
+            "3": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "4": 0,
+            "6": 0,
+            "2": 1,
+            "3": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "2": 2,
+            "3": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "0": 1,
+            "1": 2,
+            "3": 2,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 2,
+            "2": 2,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "6": 0,
+            "1": -1,
+            "2": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 1,
+            "1": 0,
+            "5": 1,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 1,
+            "2": 0,
+            "4": 1,
+            "1": 2,
+            "3": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-14",
+      "n": 7,
+      "graph6": "FCZHw",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "edges": 10,
+      "edge_curvatures": {
+        "1": 1,
+        "1/2": 3,
+        "1/4": 2,
+        "3/4": 4
+      },
+      "Scal_by_vertex": [
+        "5/4",
+        "3/2",
+        "3/2",
+        "5/4",
+        "5/2",
+        "2",
+        "2"
+      ],
+      "S": "12",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": -1,
+            "1": 2,
+            "4": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 0,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "4": 0,
+            "0": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "6": 0,
+            "1": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "4": 0,
+            "3": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": -1,
+            "2": 2,
+            "4": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "1": 0,
+            "6": 0,
+            "0": 2,
+            "2": -1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "2": 0,
+            "5": 0,
+            "1": -1,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "4": 0,
+            "0": -1,
+            "1": -1,
+            "2": 1,
+            "3": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-15",
+      "n": 7,
+      "graph6": "FCXkw",
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "edges": 10,
+      "edge_curvatures": {
+        "-1/4": 2,
+        "1/2": 2,
+        "3/2": 1,
+        "3/4": 4,
+        "5/4": 1
+      },
+      "Scal_by_vertex": [
+        "2",
+        "3/2",
+        "3/2",
+        "2",
+        "5/2",
+        "5/2",
+        "1/2"
+      ],
+      "S": "25/2",
+      "d": 4,
+      "dstar": 2,
+      "star_Eulerian_QLCs": 4,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 1,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "4": 1,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "4": 1,
+            "1": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "1": 0,
+            "2": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "5": 0,
+            "0": 2,
+            "1": -1,
+            "2": -1,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "-1/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "4": 0,
+            "0": 2,
+            "1": -1,
+            "2": -1,
+            "3": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-16",
+      "n": 7,
+      "graph6": "FCf~w",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        6,
+        6
+      ],
+      "edges": 14,
+      "edge_curvatures": {
+        "1/2": 4,
+        "2/3": 6,
+        "5/4": 3,
+        "7/6": 1
+      },
+      "Scal_by_vertex": [
+        "23/6",
+        "1",
+        "1",
+        "23/6",
+        "23/6",
+        "25/6",
+        "25/6"
+      ],
+      "S": "131/6",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "3": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 0,
+            "4": 0,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "0": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "4": 0,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "4": 0,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "3": 0,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "2/3",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "3": 0,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-17",
+      "n": 7,
+      "graph6": "FCzcw",
+      "degrees": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 11,
+      "edge_curvatures": {
+        "1/2": 4,
+        "1/4": 4,
+        "3/4": 2,
+        "5/4": 1
+      },
+      "Scal_by_vertex": [
+        "5/2",
+        "1",
+        "1",
+        "3/2",
+        "3/2",
+        "3/2",
+        "5/2"
+      ],
+      "S": "23/2",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "6": 0,
+            "4": -1,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 0,
+            "1": 2,
+            "2": 2,
+            "3": -1,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 0,
+            "1": 2,
+            "2": 2,
+            "3": -1,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "4": 1,
+            "0": 2,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "4": 1,
+            "0": 2,
+            "1": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 1,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 1,
+            "1": -1,
+            "2": -1,
+            "3": 2,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 1,
+            "1": -1,
+            "2": -1,
+            "3": 2,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-18",
+      "n": 7,
+      "graph6": "FCvdW",
+      "degrees": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 11,
+      "edge_curvatures": {
+        "1": 2,
+        "1/2": 3,
+        "1/4": 2,
+        "3/4": 4
+      },
+      "Scal_by_vertex": [
+        "5/2",
+        "1",
+        "3/2",
+        "3/2",
+        "5/2",
+        "5/2",
+        "5/2"
+      ],
+      "S": "14",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "4": 1,
+            "5": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "3": 0,
+            "6": 0,
+            "1": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 1,
+            "1": 1,
+            "2": 2,
+            "3": -1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": 0,
+            "5": 1,
+            "2": 2,
+            "3": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 0,
+            "0": 1,
+            "3": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "4": 0,
+            "0": 1,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": 1,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "0": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "0": 0,
+            "1": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 2,
+            "3": -1,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "1": -1,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-19",
+      "n": 7,
+      "graph6": "FCuvw",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "edges": 13,
+      "edge_curvatures": {
+        "1/2": 2,
+        "3/4": 10,
+        "5/4": 1
+      },
+      "Scal_by_vertex": [
+        "7/2",
+        "5/4",
+        "5/4",
+        "7/2",
+        "3",
+        "3",
+        "4"
+      ],
+      "S": "39/2",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "3": 0,
+            "6": 0,
+            "1": 1,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 0,
+            "6": 0,
+            "2": 1,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "2": 2,
+            "3": 1,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 0,
+            "0": 1,
+            "1": 2,
+            "3": 1,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "0": 0,
+            "6": 0,
+            "1": 1,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "6": 0,
+            "2": 1,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "3": 0,
+            "2": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "3": 0,
+            "1": 2,
+            "4": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-20",
+      "n": 7,
+      "graph6": "FEr~w",
+      "degrees": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6
+      ],
+      "edges": 15,
+      "edge_curvatures": {
+        "1": 4,
+        "1/2": 2,
+        "5/6": 8,
+        "7/6": 1
+      },
+      "Scal_by_vertex": [
+        "11/3",
+        "11/3",
+        "1",
+        "11/3",
+        "11/3",
+        "5",
+        "5"
+      ],
+      "S": "77/3",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "1": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "5": 0,
+            "6": 0,
+            "1": 1,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 0,
+            "4": 0,
+            "6": 1,
+            "1": 1,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "1": 1,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "4": 0,
+            "6": 1,
+            "0": 1,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 0,
+            "4": 0,
+            "5": 1,
+            "0": 1,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "6": 1,
+            "2": 2,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "5": 1,
+            "2": 2,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "6": 1,
+            "2": 2,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "5": 1,
+            "2": 2,
+            "3": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-21",
+      "n": 7,
+      "graph6": "FEzeW",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 12,
+      "edge_curvatures": {
+        "1": 4,
+        "1/2": 4,
+        "3/4": 4
+      },
+      "Scal_by_vertex": [
+        "3",
+        "3",
+        "1",
+        "1",
+        "3",
+        "3",
+        "4"
+      ],
+      "S": "18",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "1": 0,
+            "4": -1,
+            "5": -1,
+            "6": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 0,
+            "1": 1,
+            "2": 2,
+            "3": 0,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 0,
+            "1": 1,
+            "2": 2,
+            "3": 0,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": 0,
+            "5": 0,
+            "1": 1,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "0": 0,
+            "4": -1,
+            "5": -1,
+            "6": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 2,
+            "3": 0,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "6": 0,
+            "0": 1,
+            "2": 2,
+            "3": 0,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "5": 0,
+            "0": 1,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "4": 1,
+            "0": 2,
+            "1": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": -1,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-22",
+      "n": 7,
+      "graph6": "FEzVw",
+      "degrees": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "edges": 14,
+      "edge_curvatures": {
+        "1": 4,
+        "1/2": 3,
+        "3/4": 4,
+        "5/4": 1,
+        "5/6": 2
+      },
+      "Scal_by_vertex": [
+        "10/3",
+        "10/3",
+        "5/4",
+        "4",
+        "5/2",
+        "4",
+        "53/12"
+      ],
+      "S": "137/6",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "1": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 0,
+            "1": 0,
+            "2": 1,
+            "3": -1,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 0,
+            "6": 0,
+            "1": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 1,
+            "5": 0,
+            "1": 1,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 0,
+            "2": 1,
+            "3": -1,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "6": 0,
+            "0": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 0,
+            "4": 1,
+            "5": 0,
+            "0": 1,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "1": 1,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "5": 0,
+            "2": 2,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "2": 0,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "3": 0,
+            "2": 2,
+            "4": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-23",
+      "n": 7,
+      "graph6": "FEncw",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 12,
+      "edge_curvatures": {
+        "1": 4,
+        "1/2": 4,
+        "3/4": 3,
+        "5/4": 1
+      },
+      "Scal_by_vertex": [
+        "4",
+        "1",
+        "1",
+        "13/4",
+        "13/4",
+        "5/2",
+        "4"
+      ],
+      "S": "19",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "4": 0,
+            "6": 0,
+            "1": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "3": 0,
+            "6": 0,
+            "2": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 0,
+            "1": 2,
+            "2": 2,
+            "3": 1,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "0": 1,
+            "4": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "0": 1,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "5": 0,
+            "0": 1,
+            "3": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "4": 0,
+            "0": 1,
+            "1": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "0": 0,
+            "6": 0,
+            "1": -1,
+            "2": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "4": 0,
+            "1": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "3": 0,
+            "2": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": -1,
+            "2": -1,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-24",
+      "n": 7,
+      "graph6": "FFzfw",
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "edges": 15,
+      "edge_curvatures": {
+        "3/4": 9,
+        "5/6": 6
+      },
+      "Scal_by_vertex": [
+        "37/12",
+        "37/12",
+        "37/12",
+        "37/12",
+        "37/12",
+        "37/12",
+        "5"
+      ],
+      "S": "47/2",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "6": 0,
+            "1": 1,
+            "2": 1,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 0,
+            "1": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 0,
+            "1": 1,
+            "2": 1,
+            "3": 0,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "3": 0,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "3": 1,
+            "6": 0,
+            "0": 1,
+            "1": 1,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "1": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": 1,
+            "1": 1,
+            "3": 0,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-25",
+      "n": 7,
+      "graph6": "FFzvO",
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 14,
+      "edge_curvatures": {
+        "3/4": 12,
+        "5/4": 2
+      },
+      "Scal_by_vertex": [
+        "3",
+        "3",
+        "3",
+        "7/2",
+        "7/2",
+        "7/2",
+        "7/2"
+      ],
+      "S": "23",
+      "d": 4,
+      "dstar": 2,
+      "star_Eulerian_QLCs": 4,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0,
+            "1": 1,
+            "2": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "6": 0,
+            "1": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 0,
+            "1": 1,
+            "2": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": 0,
+            "1": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "0": 1,
+            "2": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "0": 1,
+            "2": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "3": 1,
+            "5": 0,
+            "0": 1,
+            "1": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "1": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "3": 0,
+            "0": 1,
+            "1": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "1": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-26",
+      "n": 7,
+      "graph6": "FF~~w",
+      "degrees": [
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6
+      ],
+      "edges": 18,
+      "edge_curvatures": {
+        "5/6": 12,
+        "7/6": 6
+      },
+      "Scal_by_vertex": [
+        "10/3",
+        "10/3",
+        "10/3",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "S": "34",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "3": 1,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "3": 1,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "3": 1,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "1": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-27",
+      "n": 7,
+      "graph6": "FQjdg",
+      "degrees": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 11,
+      "edge_curvatures": {
+        "1": 2,
+        "1/2": 4,
+        "1/4": 2,
+        "3/4": 2,
+        "5/4": 1
+      },
+      "Scal_by_vertex": [
+        "3",
+        "5/4",
+        "3",
+        "5/4",
+        "3/2",
+        "9/4",
+        "9/4"
+      ],
+      "S": "29/2",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "5": -1,
+            "6": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "6": 0,
+            "1": 2,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 0,
+            "5": 0,
+            "3": 2,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "0": 2,
+            "2": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "5": -1,
+            "6": -1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "6": 0,
+            "1": 2,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "5": 0,
+            "3": 2,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "1": 0,
+            "0": 2,
+            "2": 2,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "1": -1,
+            "3": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-28",
+      "n": 7,
+      "graph6": "FQinw",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "edges": 13,
+      "edge_curvatures": {
+        "1/6": 2,
+        "3/2": 1,
+        "5/4": 6,
+        "7/12": 4
+      },
+      "Scal_by_vertex": [
+        "13/3",
+        "5/3",
+        "13/3",
+        "5/3",
+        "13/3",
+        "13/3",
+        "8/3"
+      ],
+      "S": "70/3",
+      "d": 3,
+      "dstar": 2,
+      "star_Eulerian_QLCs": 4,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "7/12",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 0,
+            "4": 0,
+            "5": 0,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "3/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 0,
+            "0": 2,
+            "2": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "7/12",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "4": 0,
+            "5": 0,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "1": 0,
+            "0": 2,
+            "2": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "2": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "7/12",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "5": 0,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/12",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "4": 0,
+            "1": 2,
+            "3": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-29",
+      "n": 7,
+      "graph6": "FQzUW",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 12,
+      "edge_curvatures": {
+        "1": 2,
+        "1/4": 2,
+        "3/4": 8
+      },
+      "Scal_by_vertex": [
+        "11/4",
+        "11/4",
+        "3/2",
+        "3/2",
+        "11/4",
+        "11/4",
+        "3"
+      ],
+      "S": "17",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 1,
+            "5": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "6": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "6": 0,
+            "1": 1,
+            "2": -1,
+            "3": 2,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "4": 0,
+            "5": 0,
+            "1": 1,
+            "2": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 1,
+            "4": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 2,
+            "3": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "6": 0,
+            "0": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "5": 0,
+            "0": 1,
+            "3": -1
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "1": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "1": 0,
+            "0": 2,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": -1,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "3": -1,
+            "4": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-30",
+      "n": 7,
+      "graph6": "FQytW",
+      "degrees": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 12,
+      "edge_curvatures": {
+        "0": 2,
+        "1/2": 1,
+        "3/4": 6,
+        "5/4": 3
+      },
+      "Scal_by_vertex": [
+        "4",
+        "1/2",
+        "4",
+        "1/2",
+        "9/4",
+        "9/4",
+        "4"
+      ],
+      "S": "35/2",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "6": 0,
+            "1": 2,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "6": 0,
+            "3": 2,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "4": -1,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "3": 0,
+            "0": 2,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "6": 0,
+            "1": 2,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "6": 0,
+            "3": 2,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "0",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "1": 0,
+            "0": 2,
+            "2": 2,
+            "6": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "1": -1,
+            "5": 1
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "3": -1,
+            "4": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-31",
+      "n": 7,
+      "graph6": "FQzvO",
+      "degrees": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 13,
+      "edge_curvatures": {
+        "1": 4,
+        "1/2": 6,
+        "3/4": 1,
+        "5/4": 2
+      },
+      "Scal_by_vertex": [
+        "15/4",
+        "9/4",
+        "15/4",
+        "1",
+        "15/4",
+        "9/4",
+        "15/4"
+      ],
+      "S": "41/2",
+      "d": 3,
+      "dstar": 2,
+      "star_Eulerian_QLCs": 4,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "6": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "1": 1,
+            "3": 2,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 0,
+            "4": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 1,
+            "4": -1,
+            "6": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "3": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "0": 2,
+            "2": 2,
+            "4": 1,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "4": 0,
+            "0": 1,
+            "2": 1,
+            "3": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "6": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "1": 1,
+            "3": 2,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "4": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "1": 0,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-32",
+      "n": 7,
+      "graph6": "FQ~~w",
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6
+      ],
+      "edges": 17,
+      "edge_curvatures": {
+        "3/4": 12,
+        "5/4": 2,
+        "7/6": 3
+      },
+      "Scal_by_vertex": [
+        "7/2",
+        "7/2",
+        "7/2",
+        "7/2",
+        "16/3",
+        "16/3",
+        "16/3"
+      ],
+      "S": "30",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "4": 1,
+            "6": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 0,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "5/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "3": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "5": 1,
+            "6": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "4": 1,
+            "6": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "1": 0,
+            "5": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "1": 0,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "1": 0,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-33",
+      "n": 7,
+      "graph6": "FUZv_",
+      "degrees": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 13,
+      "edge_curvatures": {
+        "1": 4,
+        "1/2": 2,
+        "3/4": 7
+      },
+      "Scal_by_vertex": [
+        "7/2",
+        "11/4",
+        "11/4",
+        "7/2",
+        "1",
+        "7/2",
+        "7/2"
+      ],
+      "S": "41/2",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "5": 0,
+            "6": 0,
+            "3": -1,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "1": 1,
+            "2": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "3": 0,
+            "1": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 0,
+            "3": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "2": 1,
+            "3": -1,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "0": 1,
+            "2": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 0,
+            "0": 1,
+            "2": 1,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1/2",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "1": 1,
+            "0": -1,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "1": 1,
+            "3": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "1": 1,
+            "3": 1,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 1,
+            "5": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-34",
+      "n": 7,
+      "graph6": "FUZ~w",
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6
+      ],
+      "edges": 16,
+      "edge_curvatures": {
+        "3/4": 5,
+        "5/6": 10,
+        "7/6": 1
+      },
+      "Scal_by_vertex": [
+        "19/6",
+        "19/6",
+        "19/6",
+        "19/6",
+        "19/6",
+        "16/3",
+        "16/3"
+      ],
+      "S": "53/2",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "5": 0,
+            "6": 0,
+            "3": -1,
+            "4": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "1": 1,
+            "2": -1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 1,
+            "3": 1,
+            "6": 1,
+            "1": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 1,
+            "3": 1,
+            "5": 1,
+            "1": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "4": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "5": 0,
+            "6": 0,
+            "2": 1,
+            "3": -1
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "5": 0,
+            "6": 0,
+            "0": -1,
+            "1": 1
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 1,
+            "4": 1,
+            "6": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 1,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 1,
+            "1": 1,
+            "6": 1,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "5": 1,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "1": 1,
+            "2": 1,
+            "6": 1,
+            "0": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "1": 1,
+            "2": 1,
+            "5": 1,
+            "0": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-35",
+      "n": 7,
+      "graph6": "FUxvw",
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "edges": 15,
+      "edge_curvatures": {
+        "1": 6,
+        "3/4": 3,
+        "5/6": 6
+      },
+      "Scal_by_vertex": [
+        "43/12",
+        "43/12",
+        "43/12",
+        "43/12",
+        "43/12",
+        "43/12",
+        "5"
+      ],
+      "S": "53/2",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "6": 0,
+            "3": -1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "6": 0,
+            "1": 1,
+            "2": -1,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "6": 0,
+            "1": 1,
+            "3": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "1": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "6": 0,
+            "2": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "0": 2,
+            "2": 2
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "6": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "6": 0,
+            "0": -1,
+            "1": 1,
+            "3": 0,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 1,
+            "4": 1,
+            "5": 1,
+            "1": 2,
+            "3": 2
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "1": 0,
+            "6": 0,
+            "0": -1,
+            "2": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "5": 1,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "5": 2
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "5/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "0": 2,
+            "4": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-36",
+      "n": 7,
+      "graph6": "FUzro",
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "edges": 14,
+      "edge_curvatures": {
+        "1": 7,
+        "3/4": 7
+      },
+      "Scal_by_vertex": [
+        "7/2",
+        "7/2",
+        "7/2",
+        "7/2",
+        "7/2",
+        "7/2",
+        "7/2"
+      ],
+      "S": "49/2",
+      "d": 2,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "4": 0,
+            "5": 0,
+            "3": -1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "5": 0,
+            "1": 1,
+            "2": -1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "2": 0,
+            "1": 1,
+            "3": 0,
+            "5": 0,
+            "6": 1
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "2": 0,
+            "3": 0,
+            "1": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "5": 0,
+            "6": 0,
+            "0": 1,
+            "4": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "6": 0,
+            "0": 1,
+            "2": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "3": 0,
+            "0": 1,
+            "2": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "3": 0,
+            "4": 0,
+            "2": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "6": 0,
+            "1": 1,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "1": 1,
+            "3": 1,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "4": 0,
+            "0": -1,
+            "1": 1,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 1,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "3/4",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "1": 0,
+            "0": -1,
+            "2": 0,
+            "4": 0,
+            "5": -1
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "1",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "1": 0,
+            "2": 0,
+            "0": -1,
+            "3": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "n7-37",
+      "n": 7,
+      "graph6": "F~~~w",
+      "degrees": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "edges": 21,
+      "edge_curvatures": {
+        "7/6": 21
+      },
+      "Scal_by_vertex": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "S": "49",
+      "d": 1,
+      "dstar": 1,
+      "star_Eulerian_QLCs": 2,
+      "edge_data": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "2": 1,
+            "1": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "3": 1,
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "4": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "5": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "0": 0,
+            "6": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "2": 1,
+            "0": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "3": 1,
+            "0": 0,
+            "2": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "4": 1,
+            "0": 0,
+            "2": 0,
+            "3": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "5": 1,
+            "0": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            1,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "1": 0,
+            "6": 1,
+            "0": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "3": 1,
+            "0": 0,
+            "1": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "4": 1,
+            "0": 0,
+            "1": 0,
+            "3": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "3": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "2": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "4": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "3": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "5": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "6": 0
+          }
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "4": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "5": 0
+          }
+        },
+        {
+          "edge": [
+            5,
+            6
+          ],
+          "kappa": "7/6",
+          "optimal_potential_on_support": {
+            "5": 0,
+            "6": 1,
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        }
+      ]
+    }
+  ]
+}
