@@ -1,0 +1,14 @@
+[
+  {
+    "type": "co-eulerian",
+    "nodes": 11,
+    "bundles": 24,
+    "maps": 1978
+  },
+  {
+    "type": "eulerian",
+    "nodes": 26,
+    "bundles": 29,
+    "maps": 556
+  }
+]

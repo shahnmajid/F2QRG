@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using these programs or data."
+title: "Graph quantum Riemannian geometries over F_2: enumerator and catalogue"
+type: software
+authors:
+  - family-names: Majid
+    given-names: Shahn
+version: "2026.11.29"
+date-released: "2026-11-29"
+license: MIT

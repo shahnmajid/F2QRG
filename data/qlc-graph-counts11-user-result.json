@@ -1,0 +1,22 @@
+{
+  "source": "Completed result supplied by the author from the other laptop on 2026-11-19; not rerun locally.",
+  "rows": [
+    {
+      "n": 11,
+      "complete": true,
+      "completed_parts": 4096,
+      "parts": 4096,
+      "graphs": 1006700565,
+      "graphs_QLC": 1148626,
+      "braidings": 1148633,
+      "QLCs": 5283235,
+      "flat_QLCs": 1,
+      "star_QLCs": 2703573,
+      "flat_star_QLCs": 1,
+      "sigma0_graphs": 1148626,
+      "sigma1_graphs": 7,
+      "both_braidings_graphs": 7,
+      "worker_seconds": 6398.537775005912
+    }
+  ]
+}

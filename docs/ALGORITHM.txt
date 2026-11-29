@@ -1,0 +1,67 @@
+Exact parity completion with canonical root selection
+
+Enumerate each unlabelled simple graph H on n-1 vertices once, without a
+connectivity restriction. Add root r adjacent to precisely the odd-degree
+vertices of H. Every old vertex then has even degree. The root also has even
+degree, since H has an even number of odd-degree vertices.
+
+Conversely, delete any vertex r of an Eulerian graph G. Its neighbours become
+exactly the odd-degree vertices of G-r. Completion therefore recovers (G,r).
+Isomorphism classes of parents H correspond bijectively to isomorphism classes
+of rooted Eulerian graphs (G,r). Equivalently, a fixed G is encountered once
+for each vertex orbit under Aut(G), not once for each labelled vertex.
+
+Retain only connected completions. Require r to have maximum degree, which is
+an inexpensive rejection test. Partition G's vertices into maximum-degree
+vertices followed by all others. Run nauty with this invariant two-cell
+partition, requesting canonical labelling and automorphism orbits. Accept iff
+r lies in the orbit of the first vertex in the canonical labelling. This
+selects exactly one orbit per G. If the maximum-degree vertex is unique, accept
+without calling nauty. No global set of previously seen graphs is required.
+
+For each accepted G, list each triangle once. Union its three undirected edges
+in a disjoint-set structure; count components only on active triangle edges.
+This yields d*(G). Triangle-free graphs have d*=0, not one component per edge.
+Update the histogram and weighted sums. Test the even-common-neighbour criterion
+on these Eulerian graphs to record their additional sigma_1 contribution.
+
+Limits: the method does not count non-Eulerian sigma_1 graphs, and does not
+compute flatness or d(G). Memory is bounded per worker plus small per-partition
+records. Runtime is still exponential: every unlabelled n-1 vertex parent is
+visited, even if most are rejected before canonical labelling.
+
+The ctypes binding matches the bundled 64-bit nauty 2.8.9 option/stat structures.
+Each process has its own library state; workers are separate spawned processes.
+Histogram storage supports n<=15 (d* <= floor(|E|/3) <= 35).
+
+FOLLOW-UP: FULL ALPHA DIMENSION AND FLATNESS (25 November 2026)
+
+The parity-completion and canonical-root selection are unchanged.
+followup_core.py counts components of the directed triangle graph D(G)
+using a parity disjoint-set on unoriented edges belonging to triangles.
+For x<y<z, a cyclic triangle uses xy and yz in their ascending orientations
+and xz descending. Two joins with relative parities 0 and 1 impose these
+relations. Each consistent component lifts to two components of D(G),
+whereas an inconsistent component lifts to one. Summing these contributions
+gives d(G). The production counter does not compute d_star(G).
+
+Each graph contributes 2^d Eulerian QLCs and, if co-Eulerian, another 2^d.
+Flat Eulerian QLCs occur exactly on cycles. The co-Eulerian inner braiding
+is checked by the existing triple-intersection curvature criterion in
+qlc_graph_counting.flat_sigma1. The two additional flat non-inner QLCs on
+C3 are included separately. For n>3 all flat QLCs are inner and star-preserving.
+
+At odd order, connected co-Eulerian graphs are necessarily Eulerian, so
+the run counts every graph admitting QLCs and every QLC on them. At even
+order, all_graphs_totals is null: odd-degree co-Eulerian graphs are absent.
+The existing completed d_star histogram can be combined with the new result
+using summarise.py, without recomputing d_star on any graph.
+
+
+CONSOLIDATED RELEASE
+The public eulerian-counts.py shares one generator and checkpoint scheduler.
+--mode star uses unoriented triangle components. --mode full uses the parity
+union-find cover and tests flatness. --mode all obtains both d and d* from
+that same union-find calculation, counting its base components for d*.
+The two earlier laptop runs and their checkpoints remain separate. Existing
+JSON outputs are accepted by combine-eulerian-counts.py.

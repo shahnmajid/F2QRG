@@ -1,0 +1,23 @@
+{
+  "source": "Completed result supplied by the author from the other laptop on 2026-11-21; not rerun locally.",
+  "session_elapsed_seconds": 152453.9,
+  "rows": [
+    {
+      "n": 12,
+      "complete": true,
+      "completed_parts": 4096,
+      "parts": 4096,
+      "graphs": 164059830476,
+      "graphs_QLC": 86539294,
+      "braidings": 86539453,
+      "QLCs": 295948615,
+      "flat_QLCs": 5,
+      "star_QLCs": 192306329,
+      "flat_star_QLCs": 5,
+      "sigma0_graphs": 86539128,
+      "sigma1_graphs": 325,
+      "both_braidings_graphs": 159,
+      "worker_seconds": 1211389.3071114065
+    }
+  ]
+}

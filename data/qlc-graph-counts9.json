@@ -1,0 +1,102 @@
+{
+  "method": "Connected graph6 representatives from geng; graph parity and directed/unoriented triangle components.",
+  "scope": "Individual QLCs on one graph representative, not automorphism orbits. Flatness not computed.",
+  "rows": [
+    {
+      "n": 2,
+      "graphs": 1,
+      "graphs_QLC": 1,
+      "braidings": 1,
+      "QLCs": 1,
+      "star_QLCs": 1,
+      "sigma0_graphs": 0,
+      "sigma1_graphs": 1,
+      "both_braidings_graphs": 0,
+      "elapsed_seconds": 0.045572041999548674
+    },
+    {
+      "n": 3,
+      "graphs": 2,
+      "graphs_QLC": 1,
+      "braidings": 1,
+      "QLCs": 4,
+      "star_QLCs": 2,
+      "sigma0_graphs": 1,
+      "sigma1_graphs": 0,
+      "both_braidings_graphs": 0,
+      "elapsed_seconds": 0.002900458173826337
+    },
+    {
+      "n": 4,
+      "graphs": 6,
+      "graphs_QLC": 2,
+      "braidings": 3,
+      "QLCs": 4,
+      "star_QLCs": 4,
+      "sigma0_graphs": 1,
+      "sigma1_graphs": 2,
+      "both_braidings_graphs": 1,
+      "elapsed_seconds": 0.002458999864757061
+    },
+    {
+      "n": 5,
+      "graphs": 21,
+      "graphs_QLC": 4,
+      "braidings": 4,
+      "QLCs": 23,
+      "star_QLCs": 9,
+      "sigma0_graphs": 4,
+      "sigma1_graphs": 0,
+      "both_braidings_graphs": 0,
+      "elapsed_seconds": 0.002059000078588724
+    },
+    {
+      "n": 6,
+      "graphs": 112,
+      "graphs_QLC": 10,
+      "braidings": 12,
+      "QLCs": 31,
+      "star_QLCs": 21,
+      "sigma0_graphs": 8,
+      "sigma1_graphs": 4,
+      "both_braidings_graphs": 2,
+      "elapsed_seconds": 0.0036122919991612434
+    },
+    {
+      "n": 7,
+      "graphs": 853,
+      "graphs_QLC": 37,
+      "braidings": 37,
+      "QLCs": 289,
+      "star_QLCs": 95,
+      "sigma0_graphs": 37,
+      "sigma1_graphs": 0,
+      "both_braidings_graphs": 0,
+      "elapsed_seconds": 0.007454624865204096
+    },
+    {
+      "n": 8,
+      "graphs": 11117,
+      "graphs_QLC": 191,
+      "braidings": 198,
+      "QLCs": 1230,
+      "star_QLCs": 478,
+      "sigma0_graphs": 184,
+      "sigma1_graphs": 14,
+      "both_braidings_graphs": 7,
+      "elapsed_seconds": 0.13694524997845292
+    },
+    {
+      "n": 9,
+      "graphs": 261080,
+      "graphs_QLC": 1782,
+      "braidings": 1783,
+      "QLCs": 17741,
+      "star_QLCs": 4731,
+      "sigma0_graphs": 1782,
+      "sigma1_graphs": 1,
+      "both_braidings_graphs": 1,
+      "elapsed_seconds": 1.1104054590687156
+    }
+  ]
+}

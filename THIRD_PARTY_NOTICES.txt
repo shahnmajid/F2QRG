@@ -1,0 +1,12 @@
+Project Python code and software documentation: MIT, see LICENSE.
+
+Bundled nauty/Traces 2.8.9, including geng, labelg, the shared library and
+nauty/source.tar.gz: Apache License 2.0 with the authors and individual
+copyrights in nauty/COPYRIGHT. The full licence is nauty/LICENSE-2.0.txt.
+The C sources are unmodified. Binaries were built for 64-bit Apple Silicon.
+The ctypes interface and build script in this repository are project code.
+
+Optional z3-solver is installed separately for --method sat and is not bundled.
+Python itself is not bundled. Its licence does not set the licence of these
+independently written scripts. TeX packages are not bundled.
+The manuscript itself is not included or relicensed by this code release.

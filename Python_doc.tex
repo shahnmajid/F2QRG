@@ -1,0 +1,804 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,longtable,enumitem,tikz}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,hyperref}
+\usepackage[section]{placeins}
+\AddToHook{cmd/subsection/before}{\FloatBarrier}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\ten}{\otimes_A}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\title{Python scripts and catalogue\\Supplementary documentation for graph QRGs over $\F_2$}
+\author{Shahn Majid\\[4pt]
+\small School of Mathematical Sciences\\
+\small Queen Mary University of London\\
+\small London E1 4NS\\[3pt]
+\small\href{mailto:s.majid@qmul.ac.uk}{\texttt{s.majid@qmul.ac.uk}}}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+This document accompanies \emph{Quantum Riemannian geometries on
+graphs over $\F_2$}. It describes the Python programs, archive formats,
+reproduction commands and catalogue identifiers. All graph counts are up to
+isomorphism. Connection counts are assignments on one representative of each
+graph. The \texttt{data/} directory contains statistical summaries used in
+the paper.
+The completed nine-vertex solution archive is supplied as a compressed
+release asset. Its checksum and validation summary are in
+\path{data/archive9-manifest.json}. Smaller sample reports are in
+\texttt{examples/}.
+\tableofcontents
+\clearpage
+\section{Enumeration and reporting}
+\path{qlc-enumerator.py} generates connected graphs up to isomorphism
+and writes each QLC, its star conditions and curvature to a JSON Lines
+archive. The default \texttt{--method linear} tests the two graph parity
+conditions and solves the binary \(\alpha\)-equations for each QLC
+braiding. The alternative \texttt{--method sat} solves the original
+polynomial equations independently. Both check the resulting assignments
+against the tensor equations and compute curvature.
+
+\path{qlc-report.py} reads one completed graph block at a time and
+produces CSV statistics and \LaTeX\ solution reports. It can restrict
+the vertex range or degree sequence, parametrise the \(\alpha\)-families,
+and express cyclic Cayley examples in a displacement basis.
+
+\subsection{The raw JSON Lines archive}
+Version~3 stores one JSON object per line. A \texttt{meta} record is
+followed, for each graph, by \path{graph_start}, zero or more
+\texttt{solution} records, and \path{graph_complete}. Records in a
+graph block share its \texttt{graph6} identifier.
+
+\paragraph{Run metadata.}
+The \texttt{meta} fields \texttt{program}, \path{program_version}
+and \path{created_unix_time} identify the run.
+\texttt{field}, \texttt{calculus}, \texttt{metric},
+\path{omega_min_relations} and \texttt{curvature} specify its
+mathematical conventions.
+
+\paragraph{Graph and coordinates.}
+The \path{graph_start} record supplies \texttt{n}, \texttt{name},
+\texttt{graph6}, \texttt{edges}, \path{directed_edges},
+\path{two_paths} and \path{degree_sequence}, together with
+variable counts, equation counts and start time.
+\path{variable_names} fixes the order of the solution coordinates:
+first \path{L_xyz}, the torsion coefficients of \(\sigma\), then
+\path{A_xy}, the coefficients of \(\alpha\).
+Their numbers are \path{lambda_variables} and
+\path{alpha_variables}, with sum \path{total_variables}.
+
+\paragraph{Solutions.}
+In a \texttt{solution} record, \texttt{values} gives the binary
+assignment in this order, \path{true_variables} lists its nonzero
+coordinates, and \path{solution_number} indexes the solution within
+the graph. The flags are
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Field&Condition\\
+\midrule
+\path{sigma_zero}&\(\sigma=0\)\\
+\path{invertible_sigma}&\(\sigma\) invertible\\
+\path{sigma_star_preserving}&\((\dagger\sigma)^2=\id\)\\
+\path{alpha_zero}, \path{inner_qlc}&\(\alpha=0\)\\
+\path{alpha_star_preserving}&\(\sigma\dagger\alpha=\alpha *\)\\
+\path{connection_star_preserving}&Both star conditions\\
+\texttt{flat}&\(R_\nabla=0\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The record discriminator is \texttt{type}. JSON booleans are
+\texttt{true} or \texttt{false}; vertex labels and assignment entries are
+integers. Edges and paths are arrays of vertex labels.
+The \texttt{curvature} field is an array of objects with keys
+\texttt{edge} and \texttt{terms}, for example
+\begin{verbatim}
+"curvature": [{"edge": [0,1], "terms": []},
+              {"edge": [1,0], "terms": []}]
+\end{verbatim}
+The fields \path{curvature_reduced} and
+\path{curvature_basis_convention} record the reduction status
+and convention. Curvature is stored on each directed edge. A term \([x,y,z,w]\)
+means \(\omega_{x,y}\wedge\omega_{y,z}\ten\omega_{z,w}\);
+for fixed \(x,z,w\), the largest possible \(y\) is eliminated
+using the path-sum relation. An empty list means zero curvature on
+that edge. The archive stores individual solutions; kernel bases and
+parameterised formulas are constructed by the reporter.
+
+The coordinates reconstruct the maps without the solver. For a
+composable two-path \((x,y,z)\), put
+\[
+ \sigma(\omega_{xy}\ten\omega_{yz})
+ =\omega_{xy}\ten\omega_{yz}
+  +L_{xyz}\sum_{u:x\to u\to z}\omega_{xu}\ten\omega_{uz}.
+\]
+For each edge \(x\to y\) with a two-path between its endpoints,
+\[
+ \alpha(\omega_{xy})
+ =a_{xy}\sum_{u:x\to u\to y}\omega_{xu}\ten\omega_{uy},
+\]
+where \(a_{xy}\) is stored as \path{A_xy}. The map is zero when no such
+path exists. Then
+\(\nabla\omega=\theta\ten\omega+\sigma(\omega\ten\theta)+\alpha(\omega)\),
+where \(\theta\) is the sum of directed-edge one-forms.
+Use the stored coordinate and path orders rather than inferring them
+from the graph6 string. Counts from unfinished blocks should not be
+included in a statistical summary.
+
+\paragraph{Completion.}
+The \path{graph_complete} record repeats the graph identification
+and equation counts. It records \path{N_total},
+\path{N_invertible}, \path{N_singular},
+\path{N_sigma_zero}, \path{elapsed_seconds} and
+\texttt{truncated}. The last flag distinguishes a complete enumeration
+from one stopped at a model limit.
+The current enumerator also records \path{enumeration_method}
+and \path{equation_statistics_scope}: in linear mode the equation
+counts refer to the \(\alpha\)-systems, rather than the original
+polynomial system.
+
+\subsection{CSV statistics}
+Each graph row contains its vertex count, name, graph6 code, labelled
+edge list and degree sequence, followed by:
+\begin{description}[leftmargin=0pt,labelwidth=0pt,labelsep=0pt,style=nextline]
+\item[Connection counts.]
+\path{N_connections}, \path{N_star_preserving_connections},
+\path{N_flat_connections} and \path{N_inner_QLCs} count
+all, star-preserving, flat and inner QLCs, respectively.
+\path{N_invertible}, \path{N_singular} and
+\path{N_sigma_zero} count connections with the indicated
+braiding property.
+\item[Braiding counts.]
+\path{N_distinct_sigma}, \path{N_invertible_sigma} and
+\path{N_star_preserving_sigma} count distinct braidings with
+the respective properties, grouping by the \(L\)-coordinates.
+\item[System and run data.]
+\path{lambda_variables}, \path{alpha_variables},
+\path{total_variables}, \path{metric_equations},
+\path{linear_equations}, \path{quadratic_equations},
+\path{maximum_degree}, \path{elapsed_seconds} and
+\texttt{truncated} describe the equation system and computation.
+Here \path{maximum_degree} is polynomial degree, not vertex degree.
+\end{description}
+The \texttt{--qlc-only} option omits zero-solution graphs.
+\texttt{Subtotal n=} and \texttt{Grand total} rows sum numeric
+columns; their \path{maximum_degree} entries are sums, not maxima.
+
+\subsection{Requirements and enumeration}
+The default linear method and reporting use Python~3.12 or later and its standard
+library. Keep \path{qlc_linear.py} and
+\path{qlc_jsonl_store.py} beside the enumerator.
+The storage module uses POSIX file locking, available on macOS and
+Linux. The SAT method additionally requires \texttt{z3-solver}:
+\begin{verbatim}
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install z3-solver  # only for --method sat
+\end{verbatim}
+Install nauty's \texttt{geng} for larger graph searches and
+\texttt{labelg} for Cayley counts. Commands are run from the project folder unless another working folder is stated.
+The commands below assume these
+executables are on the command path; \texttt{--geng} and
+\texttt{--labelg} also accept full paths.
+
+To enumerate through nine vertices, or resume the same run:
+\begin{verbatim}
+python3 qlc-enumerator.py --method linear \
+    --min-n 2 --max-n 9 --raw qlc_raw9.jsonl \
+    --graph-source geng --geng geng \
+    --quiet-graphs --graph-progress 1000
+\end{verbatim}
+The main options are:
+\begin{description}[leftmargin=0pt,labelwidth=0pt,labelsep=0pt,style=nextline]
+\item[\texttt{--min-n}, \texttt{--max-n}, \texttt{--raw}]
+Vertex range and archive path; the default range is \(2\le n\le6\).
+\item[\texttt{--method linear|sat}]
+Use the classification and binary kernels (default), or solve the
+original equations with Z3.
+\item[\path{--graph-source auto|internal|geng}]
+Choose the graph generator. \texttt{auto} selects an available
+implementation; \texttt{--geng PATH} specifies the nauty executable.
+\item[\texttt{--progress N}, \texttt{--graph-progress N}]
+Print progress every \(N\) solutions or graphs; zero disables it.
+\texttt{--quiet-graphs} suppresses individual graph messages.
+\item[\texttt{--max-models N}]
+Stop the run when the current graph reaches \(N\) solutions; zero
+(default) means no limit. A limited run is not exhaustive if the
+limit interrupts a graph.
+\item[\texttt{--fresh}]
+Delete the selected archive and start again. Omit this option to resume.
+\item[\texttt{--fsync}]
+Synchronise every record to disk, in addition to graph-completion
+synchronisation.
+\end{description}
+The enumerator and reporter provide their full option lists with \texttt{--help}.
+
+\subsection{Restarting an interrupted run}
+The archive is indexed by graph identifier and record offset in
+\path{RAW.index.sqlite}. This disk-backed index can be rebuilt
+from the JSONL file; completed graphs do not accumulate in memory.
+A lock prevents simultaneous writers. Memory is still needed for the
+current graph and, during reporting, its solutions.
+
+On restart, the unfinished final graph and any partial final record
+are copied to \path{RAW.interrupted-TIMESTAMP.jsonl}. The archive
+is shortened to its last complete graph and enumeration resumes by
+recomputing the unfinished graph. Interior corruption or inconsistent
+blocks are rejected without changing the archive. To perform this
+cleanup without starting enumeration, use
+\begin{verbatim}
+python3 qlc-clean-jsonl.py --raw qlc_raw9.jsonl
+\end{verbatim}
+
+\subsection{Generating reports}
+The retained examples include \path{solutions6.tex},
+\path{solutions8.tex} and reports restricted by degree sequence.
+The saved \path{solutions8.pdf} has 3,833 pages. Its length depends
+on the reporting options; a raw solution archive need not be distributed
+as a single printed catalogue. The completed solution data through
+\(n=9\) contain 19,323 QLC assignments, of which 5,341 are
+star-preserving. The archive filename supplied to \texttt{--raw}
+may be changed without changing its format.
+
+For a CSV summary and a parameterised cyclic-basis solution report:
+\begin{verbatim}
+python3 qlc-report.py --raw qlc_raw9.jsonl \
+    --csv qlc_counts9.csv --tex solutions9.tex \
+    --min-n 2 --max-n 9 --qlc-only \
+    --parametrize-alpha --cyclic-cayley
+\end{verbatim}
+The output paths default to \path{qlc_counts.csv} and
+\path{solutions.tex}; the input defaults to \path{qlc_raw.jsonl}.
+Use \texttt{--no-tex} or \texttt{--no-csv} to produce only the other
+output. Further options are:
+\begin{description}[leftmargin=0pt,labelwidth=0pt,labelsep=0pt,style=nextline]
+\item[\texttt{--min-n}, \texttt{--max-n}]
+Restrict the vertex range; by default include all orders from two upwards.
+\item[\texttt{--restrict DEGREES}]
+Select an exact sorted degree sequence, for example
+\texttt{--restrict '(2,2,2,2)'}.
+\item[\texttt{--qlc-only}]
+Omit zero-solution graphs from the CSV. The \LaTeX\ report already
+omits them.
+\item[\texttt{--parametrize-alpha}]
+Group solutions with the same braiding, verify their \(\alpha\)-space,
+and give parameterised formulas for \(\alpha\), \(\nabla\) and curvature.
+\item[\texttt{--cyclic-cayley}]
+Recognise cyclic Cayley graphs and express connections in the
+\(e_i\) basis, retaining vertex-dependent coefficients.
+\item[\texttt{--line-width N}]
+Approximate formula width before splitting a sum; default \(88\).
+\end{description}
+
+A small report selected by degree sequence can be generated by
+\begin{verbatim}
+python3 qlc-report.py --raw qlc_raw9.jsonl \
+    --min-n 6 --max-n 6 --restrict '(4,4,4,4,4,4)' \
+    --tex solutions-octahedron.tex --no-csv \
+    --parametrize-alpha --cyclic-cayley
+\end{verbatim}
+This selects the octahedral graph \(K_{2,2,2}\). The restriction is
+on the full degree sequence, not on a chosen vertex or graph name.
+For statistics alone use
+\begin{verbatim}
+python3 qlc-report.py --raw qlc_raw9.jsonl \
+    --csv qlc_counts9.csv --max-n 9 --qlc-only --no-tex
+\end{verbatim}
+
+\section{Graph-only counting}
+The complete table, including flatness, is reproduced without a
+solution archive by
+\begin{verbatim}
+python3 qlc-graph-counts.py --max-n 10 --workers 4 \
+    --parts 4096 --geng nauty/geng --output graph-counts.json
+\end{verbatim}
+Keep \path{qlc_graph_counting.py} beside the script. Only Python's
+standard library and nauty's \texttt{geng} are required. To continue
+towards larger orders for a fixed time, use, for example,
+\begin{verbatim}
+python3 qlc-graph-counts.py --max-n 12 --workers 8 \
+    --parts 4096 --hours 10 --geng nauty/geng \
+    --output graph-counts.json
+\end{verbatim}
+The options \texttt{--min-n}, \texttt{--max-n}, \texttt{--workers},
+\texttt{--parts}, \texttt{--hours}, \texttt{--geng} and
+\texttt{--output} select the order range, worker count, partition count,
+session duration, generator and output path. A zero time limit means
+no limit. \texttt{--progress-seconds} controls the update interval;
+\texttt{--help} prints the defaults.
+Each completed \texttt{geng} partition is committed to
+\path{graph-counts.json.checkpoint.sqlite}. Repeating the command
+skips these partitions; interrupted partitions are recomputed.
+The code, \texttt{geng} executable and \texttt{--parts} must remain
+unchanged when resuming, but the time limit, worker count and maximum
+order may change. Ctrl-C saves completed work and stops the workers.
+The CSV contains only complete orders. The JSON also records partial
+rows with \texttt{complete=false}; these are not estimates of full counts.
+
+The script \path{qlc-paper-statistics.py} regenerates both the
+aggregate counts and the cyclic Cayley counts from completed blocks:
+\begin{verbatim}
+python3 qlc-paper-statistics.py --raw qlc_raw9.jsonl \
+    --max-n 9 --output-prefix qlc-paper-statistics9
+\end{verbatim}
+It uses nauty's \texttt{labelg} to remove graph-isomorphic duplicate
+Cayley presentations; \texttt{--labelg /path/to/labelg} selects its
+location. For an archive extending to larger orders, records beyond
+\texttt{--max-n} are excluded.
+
+The CSV contains graph-level counts, while intersection counts such
+as flat star-preserving QLCs are obtained from the individual solution
+flags. The paper's tables and frequencies are supplied in
+\path{qlc-paper-statistics9.csv}. Graph and connection denominators
+are distinguished in the statistics section of the paper.
+The Cayley column of the graph-class table of the paper is reproduced
+independently of the QLC archive by
+\begin{verbatim}
+python3 qlc-cayley-counts.py --max-n 13 \
+    --labelg nauty/labelg --output qlc-cayley-counts-through13.json
+\end{verbatim}
+The script enumerates every inverse-closed generating subset of every
+group of orders two through thirteen and uses \texttt{labelg} to remove
+graph-isomorphic duplicates across all groups. Besides the cyclic
+groups, the groups required are \(\Z_2^2\), \(S_3\),
+\(\Z_4\times\Z_2\), \(\Z_2^3\), \(D_8\), \(Q_8\),
+\(\Z_3^2\), \(D_{10}\), \(\Z_6\times\Z_2\), \(D_{12}\),
+\(A_4\) and the dicyclic group \(\operatorname{Dic}_3\) of order
+\(12\), where dihedral subscripts denote group orders. The output retains the multiplication tables, generating sets
+and canonical graph6 identifiers. The report's \texttt{--cyclic-cayley} option and the catalogue in
+Section~\ref{app:cyclic-catalogue} remain specific to cyclic
+presentations; the graph classification and the Cayley counts above
+have no such restriction.
+
+\subsection{Count fields and an example}
+The full counter visits every connected graph representative; the
+parity tests reject graphs with neither type of braiding before
+computing their connection counts. It does not construct individual
+solutions. In a completed row, \texttt{graphs} counts all connected
+graphs, \path{graphs_QLC} their Eulerian/co-Eulerian union,
+\path{sigma0_graphs} the Eulerian class,
+\path{sigma1_graphs} the co-Eulerian class, and
+\path{both_braidings_graphs} their intersection.
+\texttt{braidings}, \texttt{QLCs}, \path{star_QLCs},
+\path{flat_QLCs} and \path{flat_star_QLCs} count
+assignments on graph representatives, before quotienting by
+additional automorphisms. \path{worker_seconds} is summed CPU-worker
+elapsed time, not the wall time of the parallel run.
+For \(n=12\), selected fields are
+\begin{verbatim}
+"graphs": 164059830476, "graphs_QLC": 86539294,
+"sigma0_graphs": 86539128, "sigma1_graphs": 325,
+"both_braidings_graphs": 159, "braidings": 86539453,
+"QLCs": 295948615, "star_QLCs": 192306329,
+"flat_QLCs": 5, "flat_star_QLCs": 5
+\end{verbatim}
+The independent Cayley counter writes graph representatives and their
+group presentations; it does not enumerate QLCs. Its supported maximum
+order is currently thirteen. The full graph counter has no such small
+fixed bound, but feasibility is limited by the number of graphs.
+
+\section{Eulerian-only counting}
+\path{eulerian-counts.py} counts connected Eulerian graphs by parity
+completion and canonical identification. It has three modes:
+\begin{description}
+\item[\texttt{--mode star}] Compute \(d^*(G)\), its histogram and the
+star-preserving connection counts. This is the default.
+\item[\texttt{--mode full}] Compute \(d(G)\), its histogram and full
+connection counts, test both inner braidings for flatness, and retain
+the flat graphs. It does not recompute \(d^*(G)\).
+\item[\texttt{--mode all}] Compute both dimensions and flatness in one
+pass through the graphs. The two dimensions share the same triangle-component
+calculation.
+\end{description}
+At odd order every connected co-Eulerian graph is Eulerian, so these
+searches cover all graphs admitting QLCs. At even order they omit
+odd-degree co-Eulerian graphs. Use \path{qlc-graph-counts.py} for
+all-graph counts at even orders.
+
+The generator starts from every graph on \(n-1\) vertices, including
+disconnected graphs, and adds a vertex adjacent to precisely the
+odd-degree vertices. It retains connected completions and uses a
+canonical vertex-orbit test to count each Eulerian graph once.
+The proof and implementation notes are in \path{docs/ALGORITHM.txt}.
+
+The supplied nauty~2.8.9 executables and 64-bit shared library are for
+Apple Silicon macOS. For other 64-bit macOS or Linux systems,
+\path{python3 tools/build-nauty.py} builds the bundled source with a
+local C compiler and \texttt{make}. Keep the shared library and Python
+modules together. \path{QLC_NAUTY_LIBRARY} may select another build
+of this same nauty version and 64-bit interface.
+
+First reproduce the smaller counts:
+\begin{verbatim}
+python3 eulerian-counts.py --mode all --min-n 3 --max-n 11 \
+    --workers 8 --parts 128 --output check11.json
+\end{verbatim}
+A new complete calculation at thirteen would use
+\begin{verbatim}
+python3 eulerian-counts.py --mode all --min-n 13 --max-n 13 \
+    --workers 8 --parts 4096 --output counts13.json
+\end{verbatim}
+To supply only the missing full counts and flatness after a completed
+star run, use \texttt{--mode full} instead. This requires a new pass
+through the graphs, but avoids recalculating \(d^*\).
+
+Add \texttt{--hours 10} to bound a session. Repeating the command
+resumes completed partitions from the SQLite checkpoint. Keep the
+mode, \texttt{--parts}, code and library versions fixed. Worker count
+and session duration may change. \texttt{--geng PATH} selects the
+generator and \texttt{--progress-seconds N} controls progress messages.
+Ctrl-C requests a clean stop. On macOS, \texttt{caffeinate -i} prevents
+idle sleep while running with the lid open.
+
+The older separate \path{eulerian-full-flat.py} and star-counter
+checkpoints are not inputs to this consolidated version. Finish any
+existing run with its original files. Completed JSON results can be
+combined without converting their checkpoints:
+\begin{verbatim}
+python3 combine-eulerian-counts.py eulerian-full-flat13.json \
+    --star-result data/qlc-eulerian-counts13-user-result.json \
+    --output paper-counts13.json
+\end{verbatim}
+This accepts the old follow-up output or the new \texttt{--mode full}
+output. It checks shared counts and supplies the two probabilities
+used for the paper's flatness and star-preservation plots.
+
+\subsection{Outputs and interpretation}
+The JSON contains complete and partial rows, with \texttt{mode} identifying
+the requested statistics. The CSV contains only complete orders.
+Keep \path{OUTPUT.checkpoint.sqlite} to resume. Only
+\texttt{complete=true} rows are exhaustive; partitions are not random samples.
+
+The \path{histogram_dstar} and \path{histogram_d} dictionaries count
+graphs with each dimension. Single-mode outputs also provide the alias
+\texttt{histogram}, matching the older outputs. For the star histogram
+\(h_k=\#\{G:d^*(G)=k\}\),
+\begin{align*}
+\texttt{eulerian\_graphs}&=\sum_kh_k,\\
+\texttt{star\_sigma0\_QLCs}&=\sum_k2^kh_k,\\
+\texttt{positive\_excess}&=\sum_{k\ge2}(2^k-2)h_k.
+\end{align*}
+The full histogram has analogous fields \path{sigma0_QLCs} and
+\path{positive_excess_d}. Fields \path{dstar_k} and
+\path{d_k} repeat the histogram entries in the CSV.
+The \path{examples_dstar} and \path{examples_d} dictionaries
+retain one graph6 example per exceptional dimension.
+
+\path{both_graphs} counts the Eulerian/co-Eulerian intersection.
+\path{star_sigma1_on_eulerian} and
+\path{sigma1_QLCs_on_eulerian} give its additional star and full
+connection counts. The full mode retains every such graph in
+\path{co_eulerian_graphs}, with its dimension and inner flatness.
+\path{flat_graphs} lists each flat inner geometry by graph6 and
+braiding value. The two additional non-inner flat connections on
+\(C_3\) are included in \path{flat_QLCs_on_eulerian}, but not
+in this list or the star-flat count.
+
+At odd orders, \path{all_graphs_totals} supplies the available
+counts for all QLC-bearing graphs. At even orders it is \texttt{null}.
+The combined mode additionally supplies \path{star_fraction} and
+\path{flat_fraction_among_star} at odd orders.
+
+The completed \(n=12\) output has
+\begin{verbatim}
+"eulerian_graphs": 86539128,
+"star_sigma0_QLCs": 192305644,
+"both_graphs": 159, "star_sigma1_on_eulerian": 343,
+"histogram": {"0":1192, "1":79390810, "2":6182746,
+ "3":852233, "4":102526, "5":8932, "6":648,
+ "7":35, "8":5, "9":1}
+\end{verbatim}
+Thus the Eulerian star-QLC ratio is \(2.222181439\).
+The completed \(n=13\) run gives
+\begin{verbatim}
+"eulerian_graphs": 12798435868,
+"star_sigma0_QLCs": 27274476389,
+"positive_excess": 1677612800,
+"both_graphs": 108, "star_sigma1_on_eulerian": 219,
+"histogram": {"0":8147, "1":12150018333, "2":575026336,
+ "3":64471253, "4":8050269, "5":801163, "6":56906,
+ "7":3267, "8":179, "9":13, "10":2}
+\end{verbatim}
+The Eulerian star-QLC ratio is \(2.131078881\), and
+\(94.93\%\) of these graphs have \(d_*=1\).
+At odd order every connected co-Eulerian graph is Eulerian, so
+adding the \(219\) co-Eulerian star-QLCs gives the full
+star-preserving count \(27274476608\).
+The graph total agrees with the independently known Eulerian count.
+The completed result is retained in
+\path{data/qlc-eulerian-counts13-user-result.json}.
+The subsequent full/flat run is retained in
+\path{data/qlc-eulerian-full13-user-result.json}. Combining the runs gives
+34,870,883,156 QLCs, 27,274,476,608 star-preserving QLCs and one flat QLC.
+The combined counts and both dimension histograms are in
+\path{data/paper-counts13.json}.
+
+
+\section{Maps between QRGs}
+\label{app:quiver-identifiers}
+
+Each cluster consists of a graph and a fixed \(\sigma_q\); its nodes
+are parametrised by the star-preserving kernel of
+the classification theorem of the paper. Table~\ref{tab:QRG-clusters-six}
+matches the graph drawings in the co-Eulerian and Eulerian quiver figures in the paper to their cluster, graph and connection
+identifiers. The binary strings following node identifiers are
+their independent \(\alpha\)-parameters; \(0\) denotes the inner connection, also when \(d_*=0\). The exact directed-edge support of
+each kernel basis vector is saved with the cluster in the quiver JSON.
+
+\begin{center}
+\small
+\begin{longtable}{llllcl}
+\caption{All graph/\(\sigma\) clusters for \(2\le n\le6\).
+Graph drawings match the co-Eulerian and Eulerian quiver figures in the paper; \(d_*\) is the star-preserving \(\alpha\)-kernel dimension.}
+\label{tab:QRG-clusters-six}\\
+\toprule
+Cluster & Graph & graph6 & \(q\) & \(d_*\) & Nodes (parameters)\\
+\midrule
+\endfirsthead
+\toprule
+Cluster & Graph & graph6 & \(q\) & \(d_*\) & Nodes (parameters)\\
+\midrule
+\endhead
+C01 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.0000,-0.3800);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\end{tikzpicture}\\\(K_2\)} & \path{A_} & 1 & 0 & Q01\((0)\)\\
+C02 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(K_3\)} & \texttt{Bw} & 0 & 1 & Q02\((0)\), Q03\((1)\)\\
+C03 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3800,-0.0000);\draw[gray] (0.3800,-0.0000) -- (0.0000,-0.3800);\draw[gray] (0.0000,-0.3800) -- (-0.3800,-0.0000);\draw[gray] (-0.3800,-0.0000) -- (0.0000,0.3800);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3800,-0.0000) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3800,-0.0000) circle[radius=.7pt];\end{tikzpicture}\\\(C_4\)} & \texttt{C]} & 1 & 0 & Q04\((0)\)\\
+C04 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3800,-0.0000);\draw[gray] (0.3800,-0.0000) -- (0.0000,-0.3800);\draw[gray] (0.0000,-0.3800) -- (-0.3800,-0.0000);\draw[gray] (-0.3800,-0.0000) -- (0.0000,0.3800);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3800,-0.0000) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3800,-0.0000) circle[radius=.7pt];\end{tikzpicture}\\\(C_4\)} & \texttt{C]} & 0 & 0 & Q05\((0)\)\\
+C05 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3800,-0.0000);\draw[gray] (0.0000,0.3800) -- (0.0000,-0.3800);\draw[gray] (0.0000,0.3800) -- (-0.3800,-0.0000);\draw[gray] (0.3800,-0.0000) -- (0.0000,-0.3800);\draw[gray] (0.3800,-0.0000) -- (-0.3800,-0.0000);\draw[gray] (0.0000,-0.3800) -- (-0.3800,-0.0000);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3800,-0.0000) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3800,-0.0000) circle[radius=.7pt];\end{tikzpicture}\\\(K_4\)} & \texttt{C\textasciitilde{}} & 1 & 1 & Q06\((0)\), Q07\((1)\)\\
+C06 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3614,0.1174);\draw[gray] (0.3614,0.1174) -- (0.2234,-0.3074);\draw[gray] (0.2234,-0.3074) -- (-0.2234,-0.3074);\draw[gray] (-0.2234,-0.3074) -- (-0.3614,0.1174);\draw[gray] (-0.3614,0.1174) -- (0.0000,0.3800);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3614,0.1174) circle[radius=.7pt];\fill (0.2234,-0.3074) circle[radius=.7pt];\fill (-0.2234,-0.3074) circle[radius=.7pt];\fill (-0.3614,0.1174) circle[radius=.7pt];\end{tikzpicture}\\\(C_5\)} & \texttt{DLo} & 0 & 0 & Q08\((0)\)\\
+C07 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.2234,-0.3074);\draw[gray] (0.0000,0.3800) -- (-0.3614,0.1174);\draw[gray] (0.3614,0.1174) -- (0.2234,-0.3074);\draw[gray] (0.3614,0.1174) -- (-0.3614,0.1174);\draw[gray] (0.2234,-0.3074) -- (-0.3614,0.1174);\draw[gray] (-0.2234,-0.3074) -- (-0.3614,0.1174);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3614,0.1174) circle[radius=.7pt];\fill (0.2234,-0.3074) circle[radius=.7pt];\fill (-0.2234,-0.3074) circle[radius=.7pt];\fill (-0.3614,0.1174) circle[radius=.7pt];\end{tikzpicture}\\Butterfly} & \texttt{DK\{} & 0 & 2 & Q09\((00)\), Q10\((11)\), Q11\((01)\), Q12\((10)\)\\
+C08 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.2234,-0.3074);\draw[gray] (0.0000,0.3800) -- (-0.3614,0.1174);\draw[gray] (0.3614,0.1174) -- (-0.2234,-0.3074);\draw[gray] (0.3614,0.1174) -- (-0.3614,0.1174);\draw[gray] (0.2234,-0.3074) -- (-0.2234,-0.3074);\draw[gray] (0.2234,-0.3074) -- (-0.3614,0.1174);\draw[gray] (-0.2234,-0.3074) -- (-0.3614,0.1174);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3614,0.1174) circle[radius=.7pt];\fill (0.2234,-0.3074) circle[radius=.7pt];\fill (-0.2234,-0.3074) circle[radius=.7pt];\fill (-0.3614,0.1174) circle[radius=.7pt];\end{tikzpicture}\\\(K_2\vee3K_1\)} & \texttt{DF\{} & 0 & 1 & Q13\((0)\), Q14\((1)\)\\
+C09 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3614,0.1174);\draw[gray] (0.0000,0.3800) -- (0.2234,-0.3074);\draw[gray] (0.0000,0.3800) -- (-0.2234,-0.3074);\draw[gray] (0.0000,0.3800) -- (-0.3614,0.1174);\draw[gray] (0.3614,0.1174) -- (0.2234,-0.3074);\draw[gray] (0.3614,0.1174) -- (-0.2234,-0.3074);\draw[gray] (0.3614,0.1174) -- (-0.3614,0.1174);\draw[gray] (0.2234,-0.3074) -- (-0.2234,-0.3074);\draw[gray] (0.2234,-0.3074) -- (-0.3614,0.1174);\draw[gray] (-0.2234,-0.3074) -- (-0.3614,0.1174);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3614,0.1174) circle[radius=.7pt];\fill (0.2234,-0.3074) circle[radius=.7pt];\fill (-0.2234,-0.3074) circle[radius=.7pt];\fill (-0.3614,0.1174) circle[radius=.7pt];\end{tikzpicture}\\\(K_5\)} & \texttt{D\textasciitilde{}\{} & 0 & 1 & Q15\((0)\), Q16\((1)\)\\
+C10 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (-0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (-0.3291,0.1900) -- (0.0000,0.3800);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(C_6\)} & \texttt{EBj?} & 0 & 0 & Q17\((0)\)\\
+C11 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(G_{6,7}\)} & \texttt{E@ro} & 0 & 1 & Q18\((0)\), Q19\((1)\)\\
+C12 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(K_{2,4}\)} & \texttt{E?\textasciitilde{}o} & 1 & 0 & Q20\((0)\)\\
+C13 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(K_{2,4}\)} & \texttt{E?\textasciitilde{}o} & 0 & 0 & Q21\((0)\)\\
+C14 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (-0.3291,-0.1900) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(G_{6,8}\)} & \texttt{E@vg} & 0 & 1 & Q22\((0)\), Q23\((1)\)\\
+C15 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\draw[gray] (-0.3291,-0.1900) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(G_{6,9}\)} & \texttt{EBnW} & 0 & 1 & Q24\((0)\), Q25\((1)\)\\
+C16 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\draw[gray] (-0.3291,-0.1900) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(G_{6,10}\)} & \texttt{EJmw} & 0 & 1 & Q26\((0)\), Q27\((1)\)\\
+C17 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(G_{6,11}\)} & \texttt{EJ\textasciitilde{}o} & 0 & 1 & Q28\((0)\), Q29\((1)\)\\
+C18 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.0000,-0.3800);\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\draw[gray] (-0.3291,-0.1900) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(H\)} & \texttt{EK\textasciitilde{}w} & 1 & 1 & Q30\((0)\), Q31\((1)\)\\
+C19 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (0.0000,-0.3800);\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(K_{2,2,2}\)} & \texttt{E]\textasciitilde{}o} & 0 & 1 & Q32\((0)\), Q33\((1)\)\\
+C20 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (0.0000,-0.3800);\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(K_{2,2,2}\)} & \texttt{E]\textasciitilde{}o} & 1 & 1 & Q34\((1)\), Q35\((0)\)\\
+C21 & \shortstack{\begin{tikzpicture}[baseline=-.25ex,line width=.3pt]\draw[gray] (0.0000,0.3800) -- (0.3291,0.1900);\draw[gray] (0.0000,0.3800) -- (0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (0.0000,-0.3800);\draw[gray] (0.0000,0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,0.3800) -- (-0.3291,0.1900);\draw[gray] (0.3291,0.1900) -- (0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,0.1900) -- (-0.3291,0.1900);\draw[gray] (0.3291,-0.1900) -- (0.0000,-0.3800);\draw[gray] (0.3291,-0.1900) -- (-0.3291,-0.1900);\draw[gray] (0.3291,-0.1900) -- (-0.3291,0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,-0.1900);\draw[gray] (0.0000,-0.3800) -- (-0.3291,0.1900);\draw[gray] (-0.3291,-0.1900) -- (-0.3291,0.1900);\fill (0.0000,0.3800) circle[radius=.7pt];\fill (0.3291,0.1900) circle[radius=.7pt];\fill (0.3291,-0.1900) circle[radius=.7pt];\fill (0.0000,-0.3800) circle[radius=.7pt];\fill (-0.3291,-0.1900) circle[radius=.7pt];\fill (-0.3291,0.1900) circle[radius=.7pt];\end{tikzpicture}\\\(K_6\)} & \texttt{E\textasciitilde{}\textasciitilde{}w} & 1 & 1 & Q36\((0)\), Q37\((1)\)\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+The butterfly is two triangles sharing one vertex, and
+\(H=K_2\vee(K_2\sqcup K_2)\), where \(\vee\) denotes graph join.
+The symbols \(G_{n,m}\) are display labels for the indicated
+\(n\)-vertex, \(m\)-edge graph6 representative, not a general graph
+family. 
+
+
+The butterfly isomorphisms connect Q11 and Q12, with four maps in
+each direction. The six Eulerian double covers \(C_6\to K_3\) land
+on the inner flat node Q02. In the co-Eulerian part, every map from
+\(K_2\) selecting an oriented target edge is permitted. The maps
+from \(C_4\) and \(K_{2,4}\) into \(H\) or \(K_4\) select only
+inner target nodes. Section~\ref{app:arrow-counts} lists the
+non-isomorphism multiplicities.
+
+The accompanying \path{qlc-qrg-quiver6.html} allows inspection of
+individual vertex maps. The JSON archive and the reproduction commands
+are described below.
+
+\subsection{Constructing and presenting the QRG quiver}
+\path{qlc-qrg-quiver.py} reads the six-vertex archive and writes all
+star-preserving QRGs and all their vertex maps to JSON. The default
+input is \path{examples/qlc_raw6.jsonl}. The identifiers agree with
+the catalogue above and are retained when selecting a subquiver.
+\begin{verbatim}
+python3 qlc-qrg-quiver.py --out quiver.json
+python3 qlc-qrg-quiver.py --type eulerian --out eulerian.json
+python3 qlc-qrg-quiver.py --type co-eulerian --out co-eulerian.json
+\end{verbatim}
+\texttt{--type both} is the default. The selector refers to the QRG's
+braiding, not just its underlying graph: \(\sigma_0\) gives Eulerian
+geometries and \(\sigma_1\) co-Eulerian geometries. A graph admitting
+both contributes to both subquivers. \texttt{--raw PATH} selects another
+archive. The builder uses its objects of orders two through six.
+
+The presenter creates a self-contained HTML catalogue, an SVG and a
+layout file. It accepts the same type selector:
+\begin{verbatim}
+python3 qlc-present-quiver.py --input quiver.json \
+    --type eulerian --output eulerian.html
+python3 qlc-present-quiver.py --input quiver.json \
+    --type co-eulerian --output co-eulerian.html
+\end{verbatim}
+The catalogue supports inspection of individual incoming and outgoing
+maps, isomorphisms and automorphism loops. Supplied examples in
+\texttt{examples/} include both separate views.
+Keep \path{qlc_quiver_layout.py} and \path{qlc_quiver_filter.py}
+beside the presenter. The layout is designed for this six-vertex atlas.
+
+The JSON stores each node's solution number, braiding and kernel
+parameters. Each arrow records \([\psi(0),\ldots,\psi(n_W-1)]\),
+with identity and isomorphism flags. The source archive checksum is
+recorded. The two filtered quivers have respectively 26 and 11 nodes,
+and 556 and 1,978 arrows, including identities.
+
+The separate paper SVG/TikZ figures can be regenerated by
+\begin{verbatim}
+python3 qlc-paper-quiver-split.py
+\end{verbatim}
+This verifies the paper layout against \path{qlc-qrg-quiver6.json}.
+To update the marked drawing blocks in the manuscript, use
+\texttt{--embed --manuscript ../F2qrg.tex}.
+
+\subsection{Exact non-isomorphism arrow counts}
+\label{app:arrow-counts}
+
+\begin{center}
+\begin{longtable}{llr}
+\caption{Non-isomorphism arrows in the co-Eulerian and Eulerian quiver figures in the paper.}
+\label{tab:QRG-arrows-six}\\
+\toprule
+Source & Target & Number of vertex maps\\
+\midrule
+Q01 & Q04 & 8\\
+Q01 & Q06 & 12\\
+Q01 & Q07 & 12\\
+Q01 & Q20 & 16\\
+Q01 & Q30 & 22\\
+Q01 & Q31 & 22\\
+Q01 & Q34 & 24\\
+Q01 & Q35 & 24\\
+Q01 & Q36 & 30\\
+Q01 & Q37 & 30\\
+Q04 & Q06 & 24\\
+Q04 & Q30 & 32\\
+Q17 & Q02 & 6\\
+Q20 & Q30 & 48\\
+\midrule
+Total & & 310\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\section{Cyclic Cayley catalogue}
+\label{app:cyclic-catalogue}
+Table~\ref{tab:cyclic-QLC-catalogue} gives one cyclic presentation of
+each connected cyclic Cayley graph through nine vertices, together
+with its complete \(\alpha\)-family and its star-preserving subfamily.
+Graphs are counted up to graph isomorphism, rather than by their
+possible cyclic presentations. The branch bit specifies
+\[
+ \sigma_q(e_i\ten e_j)
+ =e_i\ten e_j+(q+\delta_{i+j,0})D_{i+j},\qquad
+ D_s=\sum_{\substack{a,b\in C\\a+b=s}}e_a\ten e_b.
+\]
+The dimensions \(d\) and \(d_*\) give respectively \(2^d\) QLCs
+and \(2^{d_*}\) star-preserving QLCs on each listed branch.
+A dash means no QLC exists. The compact family notation is:
+\begin{itemize}
+\item \(0\): \(\alpha=0\).
+\item \(T\): \(\alpha(e_i)=tD_i\) for every \(i\in C\),
+      with \(t\in\F_2\); every value is star-preserving.
+\item \(P_J\): \(C=J\sqcup(-J)\), and
+      \(\alpha(e_i)=t_+D_i\) for \(i\in J\),
+      \(\alpha(e_i)=t_-D_i\) for \(i\in-J\).
+      The two bits are independent; star preservation is \(t_+=t_-\).
+\end{itemize}
+The remaining family \(A\) is at \(n=9\),
+\(C=\{\pm1,\pm3\}\). With
+\(\chi_r(x)=\delta_{x\bmod3,r}\), it is
+\[
+ \alpha(e_{\pm1})=0,\qquad
+ \alpha(e_3)=\sum_{r=0}^2t_r^+\chi_rD_3,\qquad
+ \alpha(e_{-3})=\sum_{r=0}^2t_r^-\chi_rD_{-3}.
+\]
+Star preservation requires \(t_r^+=t_r^-\); translation invariance
+requires each of \(t_r^+\) and \(t_r^-\) to be independent of \(r\).
+
+\begin{longtable}{r l c c c l}
+\caption{Connected cyclic Cayley graphs through nine vertices and their
+complete QLC families over \(\F_2\).}\label{tab:cyclic-QLC-catalogue}\\
+\toprule
+\(n\)&Generating set \(C\)&\(q\)&\(d\)&\(d_*\)&\(\alpha\)-family\\
+\midrule
+\endfirsthead
+\toprule
+\(n\)&Generating set \(C\)&\(q\)&\(d\)&\(d_*\)&\(\alpha\)-family\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+2&\(\{1\}\)&\(1\)&0&0&\(0\)\\
+3&\(\{\pm1\}\)&\(0\)&2&1&\(P_{\{1\}}\)\\
+4&\(\{\pm1\}\)&\(0,1\)&0&0&\(0\)\\
+4&\(\{\pm1,2\}\)&\(1\)&1&1&\(T\)\\
+5&\(\{\pm1\}\)&\(0\)&0&0&\(0\)\\
+5&\(\{\pm1,\pm2\}\)&\(0\)&1&1&\(T\)\\
+6&\(\{\pm1\}\)&\(0\)&0&0&\(0\)\\
+6&\(\{\pm1,3\}\)&\(-\)&-&-&\(-\)\\
+6&\(\{\pm2,3\}\)&\(-\)&-&-&\(-\)\\
+6&\(\{\pm1,\pm2\}\)&\(0,1\)&2&1&\(P_{\{1,-2\}}\)\\
+6&\(\{\pm1,\pm2,3\}\)&\(1\)&1&1&\(T\)\\
+7&\(\{\pm1\}\)&\(0\)&0&0&\(0\)\\
+7&\(\{\pm1,\pm2\}\)&\(0\)&2&1&\(P_{\{1,-2\}}\)\\
+7&\(\{\pm1,\pm2,\pm3\}\)&\(0\)&1&1&\(T\)\\
+8&\(\{\pm1\}\)&\(0\)&0&0&\(0\)\\
+8&\(\{\pm1,4\}\)&\(-\)&-&-&\(-\)\\
+8&\(\{\pm1,\pm2\}\)&\(0\)&2&1&\(P_{\{1,-2\}}\)\\
+8&\(\{\pm1,\pm3\}\)&\(0,1\)&0&0&\(0\)\\
+8&\(\{\pm1,\pm2,4\}\)&\(-\)&-&-&\(-\)\\
+8&\(\{\pm1,\pm3,4\}\)&\(1\)&1&1&\(T\)\\
+8&\(\{\pm1,\pm2,\pm3\}\)&\(0,1\)&1&1&\(T\)\\
+8&\(\{\pm1,\pm2,\pm3,4\}\)&\(1\)&1&1&\(T\)\\
+9&\(\{\pm1\}\)&\(0\)&0&0&\(0\)\\
+9&\(\{\pm1,\pm2\}\)&\(0\)&2&1&\(P_{\{1,-2\}}\)\\
+9&\(\{\pm1,\pm3\}\)&\(0\)&6&3&\(A\)\\
+9&\(\{\pm1,\pm2,\pm3\}\)&\(0\)&1&1&\(T\)\\
+9&\(\{\pm1,\pm2,\pm4\}\)&\(0\)&2&1&\(P_{\{1,4,-2\}}\)\\
+9&\(\{\pm1,\pm2,\pm3,\pm4\}\)&\(0\)&1&1&\(T\)\\
+\end{longtable}
+The catalogue is regenerated by \path{qlc-cyclic-catalogue.py}; its
+machine-readable output records both kernel bases and their characteristic
+function supports.
+
+
+\subsection{Regeneration and machine-readable families}
+From the project folder run
+\begin{verbatim}
+python3 qlc-cyclic-catalogue.py --max-n 6 --output cyclic6.json
+\end{verbatim}
+The options \texttt{--min-n}, \texttt{--max-n} and \texttt{--output}
+select the range and file. Defaults cover orders two through nine.
+It requires \path{qlc-enumerator.py} and nauty's \texttt{labelg}
+(default \texttt{nauty/labelg}, configurable with \texttt{--labelg}). Each record contains \texttt{n}, the generating set
+\texttt{C}, \texttt{graph6} and a list \texttt{branches}.
+Each branch stores \texttt{q}, \path{full_dimension},
+\path{full_supports}, \texttt{dimension}, \texttt{supports}
+and a compact \texttt{form} description. The first pair describes
+all QLCs, the second the star-preserving subspace.
+
+A support basis vector assigns to each displacement \(i\in C\)
+a set \(S_i\) of initial vertices. Its map is
+\(\alpha(e_i)=\chi_{S_i}D_i\); arbitrary independent binary
+linear combinations give the entire family. JSON object keys for
+displacements are strings. The script checks each kernel generator
+against the original metric equations and checks the star generators
+against the star condition. It prints a short per-graph summary;
+the compact mathematical table above is its presentation in the paper.
+The reporter's \texttt{--cyclic-cayley} option additionally gives
+\(\nabla\) and curvature from an existing solution archive.
+
+
+\section{Scalar observables for Appendix A}
+The directory \path{tools/physics/} reproduces the scalar plots for
+connected Eulerian graphs with \(4\leq |G|\leq n\), all star-preserving
+Eulerian connections, and weight \(e^{-\beta\mathcal S(G)}\) per
+connection. The binary observable averages over vertices and
+star-compatible lifts \emph{before} taking powers. Both this convention
+and the alternative moments over lifts are retained.
+
+From the main package folder, run
+\begin{verbatim}
+python3 tools/physics/binary_scalar.py
+python3 tools/physics/lift-averaged-observable.py
+python3 tools/physics/cumulative_moments.py
+python3 tools/physics/figure-data.py
+\end{verbatim}
+These use the supplied exact Smith catalogues, without the large
+solution archive. They also check the binary scalar formula against
+small-graph curvature contractions and independently check the
+lift-averaged values using triangle components.
+The output \path{tools/physics/paper-scalar-figure.json} gives the
+four plotted moments for \(\beta=0,1/2,1,2\). Its \texttt{n} is the
+cutoff, while the Smith observable is \(\mathcal S(G)/|G|\).
+
+To regenerate a Smith catalogue, for example at order six, run
+\begin{verbatim}
+python3 tools/physics/catalogue.py --n 6
+\end{verbatim}
+This requires nauty's \texttt{geng}. Every edge curvature is checked
+by exact dual optimisation, minimum-cost transport and edge reversal.
+Per-graph moments are rational, and Boltzmann weights are evaluated
+numerically. The directory's README describes all files and commands.
+
+\end{document}

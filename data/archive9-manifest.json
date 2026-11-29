@@ -1,0 +1,86 @@
+{
+  "input": "qlc_raw9.jsonl",
+  "compressed": "qlc_raw9.jsonl.gz",
+  "complete": true,
+  "format_version": 3,
+  "bytes": 1267025500,
+  "sha256": "f5d8c5166a6c8f47037afcd5c2d9bc7b8f8a3da829f9bf81fe17be75fbdb1154",
+  "compressed_bytes": 68160237,
+  "compressed_sha256": "f29da2034eb9a3427a85fc002d39c29da323cc269cc1bf9685f73267baeb6bd8",
+  "lines": 565708,
+  "validation": "JSON structure, unique complete graph blocks, coordinate lengths, truncation flags and per-graph solution counts; tensor equations not re-solved.",
+  "rows": [
+    {
+      "n": 2,
+      "graphs": 1,
+      "QLCs": 1,
+      "star_QLCs": 1,
+      "flat_QLCs": 1,
+      "flat_star_QLCs": 1,
+      "inner_QLCs": 1
+    },
+    {
+      "n": 3,
+      "graphs": 2,
+      "QLCs": 4,
+      "star_QLCs": 2,
+      "flat_QLCs": 3,
+      "flat_star_QLCs": 1,
+      "inner_QLCs": 1
+    },
+    {
+      "n": 4,
+      "graphs": 6,
+      "QLCs": 4,
+      "star_QLCs": 4,
+      "flat_QLCs": 3,
+      "flat_star_QLCs": 3,
+      "inner_QLCs": 3
+    },
+    {
+      "n": 5,
+      "graphs": 21,
+      "QLCs": 23,
+      "star_QLCs": 9,
+      "flat_QLCs": 1,
+      "flat_star_QLCs": 1,
+      "inner_QLCs": 4
+    },
+    {
+      "n": 6,
+      "graphs": 112,
+      "QLCs": 31,
+      "star_QLCs": 21,
+      "flat_QLCs": 2,
+      "flat_star_QLCs": 2,
+      "inner_QLCs": 12
+    },
+    {
+      "n": 7,
+      "graphs": 853,
+      "QLCs": 289,
+      "star_QLCs": 95,
+      "flat_QLCs": 1,
+      "flat_star_QLCs": 1,
+      "inner_QLCs": 37
+    },
+    {
+      "n": 8,
+      "graphs": 11117,
+      "QLCs": 1230,
+      "star_QLCs": 478,
+      "flat_QLCs": 4,
+      "flat_star_QLCs": 4,
+      "inner_QLCs": 198
+    },
+    {
+      "n": 9,
+      "graphs": 261080,
+      "QLCs": 17741,
+      "star_QLCs": 4731,
+      "flat_QLCs": 1,
+      "flat_star_QLCs": 1,
+      "inner_QLCs": 1783
+    }
+  ]
+}

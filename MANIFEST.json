@@ -1,0 +1,556 @@
+{
+  "version": "2026.11.29",
+  "description": "Code ZIP contents; large archive supplied separately.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 209,
+      "sha256": "84fac5fd07a5d76d87de36c0059f0866a44228dd941ff10a345636337acef6ee"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 314,
+      "sha256": "8426ad454010bdcd591cc667459a0b2cbe878ec15ea3c4b7727f0dcc74ed8521"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "60ede299dfde8e201d3ad27159435a463cf26f5a1da9ac21276114ffe7f17cc3"
+    },
+    {
+      "path": "PUBLISHING.md",
+      "bytes": 1590,
+      "sha256": "b1e56aefaa0282c844c8cab31da5205fe621a6d3680687928946fa73eb4b4b0d"
+    },
+    {
+      "path": "Python_doc.pdf",
+      "bytes": 376444,
+      "sha256": "dd546cd528b7a73ae17429ebe31b3abc78adb9eb4b06e3a5236f8c39239697db"
+    },
+    {
+      "path": "Python_doc.tex",
+      "bytes": 51102,
+      "sha256": "509e5f3c0c992e5dafb5473db6c1416563c9480a46232f61deb5759eaaa14520"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7982,
+      "sha256": "7a15e5bc15544ea9c7b5ddd152b6027a83b1dc7cbf52ec81020c2da6ca220e3e"
+    },
+    {
+      "path": "TESTED.md",
+      "bytes": 3339,
+      "sha256": "11e15c4e9a434e8560fd205d3c0b708959a8e78e9c5de6a35e309bca431b567d"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 731,
+      "sha256": "1d127056b7d93b9512e106de172c1c0a6bab30ddcd02b9db6f58fda77bcbb0d7"
+    },
+    {
+      "path": "checks/eulerian-full13-validation.json",
+      "bytes": 2069,
+      "sha256": "27632632ca77dc524915a07b98debec573ca8ae39a5d796ede7a004ff381b7c1"
+    },
+    {
+      "path": "checks/final-package-validation.json",
+      "bytes": 235,
+      "sha256": "1f2d06501318c1d5d47d37552e55c1cf85b308c2c981599e4070af9a1bef5c3d"
+    },
+    {
+      "path": "checks/quiver-paper-split.json",
+      "bytes": 177,
+      "sha256": "105b6a8a703a790fd4977b5d521b44b56b326c438e7fdb67d7965c8bdeeaac01"
+    },
+    {
+      "path": "combine-eulerian-counts.py",
+      "bytes": 2386,
+      "sha256": "a8f297ff85e8ac1624721ba83b11cdb545b5689be27399a0419cd45ff86c6e00"
+    },
+    {
+      "path": "data/archive9-manifest.json",
+      "bytes": 1825,
+      "sha256": "e3392b4162c0c053126dc96aeba01f73d01af6378c5188a81ed4319f0a686755"
+    },
+    {
+      "path": "data/eulerian-full-through11.json",
+      "bytes": 25982,
+      "sha256": "7ba467d625391cf3376a351398ebc3f99195c115521997dfb4db63d575295fbe"
+    },
+    {
+      "path": "data/eulerian-joint12.json",
+      "bytes": 2008,
+      "sha256": "151057e3a97f5bd9bb3502eee4af9b010f253e5a72ae12c294e1ac9638c38277"
+    },
+    {
+      "path": "data/eulerian-star-through10.json",
+      "bytes": 10746,
+      "sha256": "012fa58038cf64dd6c780a980067b90a4b06f540b9233253be1f891ca203f71b"
+    },
+    {
+      "path": "data/eulerian-star11.json",
+      "bytes": 1955,
+      "sha256": "91138082496e588655b2aebf47cbade0a54d16cc1c6f5ba4d98379ba240fedaf"
+    },
+    {
+      "path": "data/paper-counts13.json",
+      "bytes": 980,
+      "sha256": "d7693583b178b441d0fa2e2c156b064ccd2bab0513a5189f6a48a035eb6bb969"
+    },
+    {
+      "path": "data/qlc-cayley-counts-through13.json",
+      "bytes": 295625,
+      "sha256": "302aa38dbf296ba691a8ed7d26a7c75e077d7ec58c3a6fc4282851df152860fb"
+    },
+    {
+      "path": "data/qlc-cyclic-catalogue9.json",
+      "bytes": 38263,
+      "sha256": "f78640cbc8d3c2c9d01216c2afda1e011bb88a174f26fb4c066defc39604bf11"
+    },
+    {
+      "path": "data/qlc-eulerian-counts12-user-result.json",
+      "bytes": 1975,
+      "sha256": "53aa7e52f283bf39bb9177192d8a00d52d1156b6de417ded44f77a2857240d48"
+    },
+    {
+      "path": "data/qlc-eulerian-counts13-user-result.json",
+      "bytes": 2098,
+      "sha256": "d77cc946b1a812e31b1e54a4f67d7e69fa26c9926d209cc9a7dfda33a9cb327b"
+    },
+    {
+      "path": "data/qlc-eulerian-full13-user-result.json",
+      "bytes": 3431,
+      "sha256": "4095b5d8453464bdbd4659aeb7985e35f77189623dde6a215784fe02ed07ca5f"
+    },
+    {
+      "path": "data/qlc-graph-counts11-user-result.json",
+      "bytes": 553,
+      "sha256": "ed84b55a3f582b87d3b4f90925ecdc9b0a22e4f0b97f9af44e499be6d782e182"
+    },
+    {
+      "path": "data/qlc-graph-counts12-user-result.json",
+      "bytes": 606,
+      "sha256": "966a58aab97d277eab8adb1fdbf07cafa14cc8d3c7de1e97157eeb2811b89d3b"
+    },
+    {
+      "path": "data/qlc-graph-counts9.json",
+      "bytes": 2390,
+      "sha256": "d06397422e3d65b08b497f09149ac05d75ebff80974217c65c75075ec565017b"
+    },
+    {
+      "path": "data/qlc-verified-graph-counts10.json",
+      "bytes": 3750,
+      "sha256": "83075e8109b949166c6bcd42369bca884f4fe825844d09afe3b839c3177fa890"
+    },
+    {
+      "path": "docs/ALGORITHM.txt",
+      "bytes": 3989,
+      "sha256": "4584852ae7ca6eb90626de73fda0b423c491731934edf565598e00626bad9fa8"
+    },
+    {
+      "path": "eulerian-counts.py",
+      "bytes": 15013,
+      "sha256": "c417fcf1de87ce0e95e41cf18aedbb3fcbffd0302194a6e3fd5900a73f0c98ce"
+    },
+    {
+      "path": "eulerian_core.py",
+      "bytes": 4049,
+      "sha256": "0a156683f7f1e7f0a3cf6d59b1e888f2d1b5257ed605f4761511dd15db45f141"
+    },
+    {
+      "path": "examples/qlc_counts6.csv",
+      "bytes": 28484,
+      "sha256": "08fd23c75a22bea807d26ecb416227378023087e6210ace5c35faa6309552aa2"
+    },
+    {
+      "path": "examples/qlc_counts8.csv",
+      "bytes": 3239111,
+      "sha256": "a8c401275cfad1547c6ee5b3e7c62bdf4a4b580e59a4b52a7547bbde0e4510a3"
+    },
+    {
+      "path": "examples/qlc_counts9.csv",
+      "bytes": 622370,
+      "sha256": "65c69b03b3d6fea7f3ecc5ac846e1f7bfe1e195ab954679a30ee20032f44420d"
+    },
+    {
+      "path": "examples/qlc_counts_res.csv",
+      "bytes": 354,
+      "sha256": "859e8a7f0f9341c0e401825636e6d10489ad82b5c1ab12b94e846783bd8c8f72"
+    },
+    {
+      "path": "examples/qlc_counts_res4.csv",
+      "bytes": 5483,
+      "sha256": "02febde1eac53f0f3cd1067aa2331b3fc1cb9b576b250429a1e661e38025f484"
+    },
+    {
+      "path": "examples/qlc_counts_res6.csv",
+      "bytes": 2033,
+      "sha256": "6ff825d0ea2ee97a79c86fb7f09189b2cfdbb5c4821d8b11e4370cf8ad06a68a"
+    },
+    {
+      "path": "examples/qlc_raw6.jsonl",
+      "bytes": 414697,
+      "sha256": "5b1a4feaccba7625565b0dabfa42a7e57e9f40831395181cee60d0814234f16c"
+    },
+    {
+      "path": "examples/quiver-co-eulerian.html",
+      "bytes": 209806,
+      "sha256": "e9b4d40933585adc9c81c61e1b27e4522790bd1f3c3a0a907d9c9db82a898143"
+    },
+    {
+      "path": "examples/quiver-co-eulerian.layout.json",
+      "bytes": 228966,
+      "sha256": "a5aa2b30bc8a739e4022d1d6ef2cc9fe79d3a1aa9c8b0d11b66c231b38e1f03c"
+    },
+    {
+      "path": "examples/quiver-co-eulerian.svg",
+      "bytes": 21633,
+      "sha256": "97b5cfd5188b8f784b93b652f9109852b1deed9366d24319d7bd069413b1c60e"
+    },
+    {
+      "path": "examples/quiver-eulerian.html",
+      "bytes": 108933,
+      "sha256": "07676e481718eb9b957a6c637eb7914aa4306e116d5c4a60e0bb1e36bd2bc7d0"
+    },
+    {
+      "path": "examples/quiver-eulerian.layout.json",
+      "bytes": 225872,
+      "sha256": "bba1c924fc4d08c484b188f55b143ac2942a83917d01c811e4476848c8135be2"
+    },
+    {
+      "path": "examples/quiver-eulerian.svg",
+      "bytes": 37973,
+      "sha256": "1fdf646315159c5181a189ba7b3a9aca7da7950b0bad571a30f97cf46a8b05f9"
+    },
+    {
+      "path": "examples/solutions6.pdf",
+      "bytes": 457176,
+      "sha256": "f8e7ca25929a8a64e4fe326c371499ce3ed395b9bc50a8260abc7d8dfc30a5f2"
+    },
+    {
+      "path": "examples/solutions6.tex",
+      "bytes": 711479,
+      "sha256": "3c17ca7fc038579cf0a148fb287f677b6cb4de056b797cd0a0e243d0c4c05cf4"
+    },
+    {
+      "path": "examples/solutions8.pdf",
+      "bytes": 6276730,
+      "sha256": "f3f680a288dfcfc277558540a2f5d0c9d79c49af91eed30ebe86e2eba7bebdc6"
+    },
+    {
+      "path": "examples/solutions8.tex",
+      "bytes": 24084555,
+      "sha256": "9f50be3fc48ef73aff2f93939f1468d0c0c490c53e49655524cdd6f87dae0046"
+    },
+    {
+      "path": "examples/solutions_res.tex",
+      "bytes": 2130,
+      "sha256": "7943ecb1eaeb04e99fda6a48e0af033ba9be512e89c044f5cd1d250f4c6f4b8e"
+    },
+    {
+      "path": "examples/solutions_res4.tex",
+      "bytes": 1386205,
+      "sha256": "39943b27f2d6293611063863ee7b55251c25a2e6e1fb7ba7449eeeb57110e55f"
+    },
+    {
+      "path": "examples/solutions_res6.pdf",
+      "bytes": 670495,
+      "sha256": "fc37cd86f02d9b3425405e3f5ae02768dca3d5d485c090d140441c07c8a2a175"
+    },
+    {
+      "path": "examples/solutions_res6.tex",
+      "bytes": 1935849,
+      "sha256": "65b75512c0416dd825eb24e91cbe56a5a4aa7fea1ec26114072690edf17a9054"
+    },
+    {
+      "path": "followup_core.py",
+      "bytes": 1599,
+      "sha256": "f2062d5cbe92d184b0646a749554d9a97c698fb54d9d5624805f73a22c240abf"
+    },
+    {
+      "path": "libnautyL1-2.8.9.dylib",
+      "bytes": 473955,
+      "sha256": "7da07b4fc5947b881008b15d2dfbc24adfc4b4bd427e7671d79528c485fb6cda"
+    },
+    {
+      "path": "nauty/COPYRIGHT",
+      "bytes": 2164,
+      "sha256": "e9448f381ccd8b293fd325e5f6908a0e96384053c17ccc9c1c0f599df531cc8f"
+    },
+    {
+      "path": "nauty/LICENSE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "nauty/geng",
+      "bytes": 141905,
+      "sha256": "8d3eb491b84abf8bcba0569b2bef3a2575d5fa196bdd8b433228cb9238781e18"
+    },
+    {
+      "path": "nauty/labelg",
+      "bytes": 428963,
+      "sha256": "aa5e7c435cc58b1452c74dec1cdac2f7f102d4a1b12dd6a825a25542c4c81780"
+    },
+    {
+      "path": "nauty/source.tar.gz",
+      "bytes": 1184204,
+      "sha256": "0b54fbc43d2e20b31a4ca39935aa3b7672ee1f11c81b01f5274af900394b21df"
+    },
+    {
+      "path": "qlc-cayley-counts.py",
+      "bytes": 6303,
+      "sha256": "2e2b688786850b2422527333c167e4da28d513e8fa961a34c38ab67f55fe5326"
+    },
+    {
+      "path": "qlc-clean-jsonl.py",
+      "bytes": 509,
+      "sha256": "d4c35ffba31f761532574c6aa61c8360687fb33ea20cb7d846671895c9e98dbd"
+    },
+    {
+      "path": "qlc-cyclic-catalogue.py",
+      "bytes": 3696,
+      "sha256": "f6f563a0d98bc21a197efc1b751a9516ebc6da3c4436674885f33856f61fdacf"
+    },
+    {
+      "path": "qlc-enumerator.py",
+      "bytes": 63394,
+      "sha256": "bc0c28cbbbaee4db4392bc1979dd854e81a7e318581c8798f839121cd5acc16d"
+    },
+    {
+      "path": "qlc-graph-counts.py",
+      "bytes": 9477,
+      "sha256": "1ea6479b3c7eea62f9569b1b3de7aafba2d0681cde9c0ac7eb51d363aa94d263"
+    },
+    {
+      "path": "qlc-paper-quiver-split.py",
+      "bytes": 12285,
+      "sha256": "8eb467d96aebae78803d2b80bf0dd48e8b110201ee5fe8a6978abe0c9be3bc55"
+    },
+    {
+      "path": "qlc-paper-statistics.py",
+      "bytes": 3317,
+      "sha256": "5886754aacacd77d052329c85d38b69c730b30ae30892779d5085d88601b9f7a"
+    },
+    {
+      "path": "qlc-present-quiver.py",
+      "bytes": 9578,
+      "sha256": "ce4439fd53ede500ad794e36edcfc770a39dfbec3b4bd1f0b4901933d7bbef2a"
+    },
+    {
+      "path": "qlc-qrg-quiver.py",
+      "bytes": 12732,
+      "sha256": "ba9e5cd28eb1793f37b7a75e71203605e67686b4dff25d30ddc7bdcee9afcf62"
+    },
+    {
+      "path": "qlc-qrg-quiver6-co-eulerian.svg",
+      "bytes": 19333,
+      "sha256": "bc22a24f332dcd710f9d21245ebcfa6485ef573fde019dc3044d699095a6825d"
+    },
+    {
+      "path": "qlc-qrg-quiver6-co-eulerian.tikz",
+      "bytes": 18026,
+      "sha256": "d1350ae6ad62a0953393e83bb55ed1636680438697f03e16970bc8f6a7006cf7"
+    },
+    {
+      "path": "qlc-qrg-quiver6-eulerian.svg",
+      "bytes": 32470,
+      "sha256": "52bd93c053ce02b695d990917013d0e888b8a378f5a073ff3714e853019b7cb4"
+    },
+    {
+      "path": "qlc-qrg-quiver6-eulerian.tikz",
+      "bytes": 30342,
+      "sha256": "97e9796a65d1ebb159a7a34f4da0b8e4a1d7d207aea524320b358a6e0e2b8dc6"
+    },
+    {
+      "path": "qlc-qrg-quiver6-paper-layout.json",
+      "bytes": 455255,
+      "sha256": "383bef799ce5f5e5cf7b8977ecf1c6f324f4d28a48d0b7162492b78755011b7c"
+    },
+    {
+      "path": "qlc-qrg-quiver6-paper.svg",
+      "bytes": 58879,
+      "sha256": "85647a2fadddd762c0a3d508bcc7c671b452ca40a63d1e823d1368fa849dbcbe"
+    },
+    {
+      "path": "qlc-qrg-quiver6.json",
+      "bytes": 580170,
+      "sha256": "3bc89c3b87f6c8adb39da4ee63e47560dfb0a1d5d620a74c2d8580bf667e643c"
+    },
+    {
+      "path": "qlc-report.py",
+      "bytes": 74454,
+      "sha256": "83c2b6dbcd9b5e3413d5740c966e6602f9ec4decea4b1bab9771bd25a8d722ac"
+    },
+    {
+      "path": "qlc-test-flat-criteria.py",
+      "bytes": 2256,
+      "sha256": "12cfeb4e41cf10ef158896b13fb3df9d502e512f7cf41281369b80eaca2754a3"
+    },
+    {
+      "path": "qlc-test-jsonl-store.py",
+      "bytes": 3345,
+      "sha256": "82ed9ec5a77982cc75b3a1f43cff1b8af422d78f0ee9f78325c8cc6051e94ef4"
+    },
+    {
+      "path": "qlc-test-linear.py",
+      "bytes": 906,
+      "sha256": "7c874d77460427237766fe990bbf897946ed99f4da615744716845352676aee3"
+    },
+    {
+      "path": "qlc_graph_counting.py",
+      "bytes": 3459,
+      "sha256": "9506c6c2bfbee9cdd605cd32f6e1839fed57ca41547b8814e4588363fa635e3e"
+    },
+    {
+      "path": "qlc_jsonl_store.py",
+      "bytes": 6594,
+      "sha256": "bdde73120572e7e89d0d72dcd7ef1ab6044bad3fe50a964f61fc72a44f5c3060"
+    },
+    {
+      "path": "qlc_linear.py",
+      "bytes": 3152,
+      "sha256": "9f7cf17c98c8c8d1a97b6f0f1f9c1f7ff32e6cf1c4c3c75f29730b5cc0b6f88e"
+    },
+    {
+      "path": "qlc_quiver_filter.py",
+      "bytes": 1615,
+      "sha256": "08e348fc564e7b49802ec6e1e26cd0f9cb5adb6b1f4e951eff9e933dae9c069d"
+    },
+    {
+      "path": "qlc_quiver_layout.py",
+      "bytes": 12543,
+      "sha256": "2d6834a7016f11f30b9a56f6602c163f401d22883e00c0fabb399f6fc47b007f"
+    },
+    {
+      "path": "release-assets/README.md",
+      "bytes": 568,
+      "sha256": "bdf5450deb4410fc127469b08c767abf33a971a78187b80a9e86c5f79cc3efc7"
+    },
+    {
+      "path": "requirements-sat.txt",
+      "bytes": 92,
+      "sha256": "56bffae228afe0b3b4c4c3de3b8ab4f8f683a5953e930757e86ca490a7492276"
+    },
+    {
+      "path": "tests/verify.py",
+      "bytes": 4244,
+      "sha256": "a306b7df96bd3a32e1184fc71eec62c99170be6e311403f6eb8a0a860abe0e75"
+    },
+    {
+      "path": "tools/build-nauty.py",
+      "bytes": 1270,
+      "sha256": "6cedac7395ce974b168b872b7df1e7642fbcbb46339168ddef6036a1ad55c040"
+    },
+    {
+      "path": "tools/build-release.py",
+      "bytes": 1895,
+      "sha256": "5be172d1e096cfbe0a8d7910c8b45dc62b177c9345e29ebc3fa7bb9dd36a9887"
+    },
+    {
+      "path": "tools/count-eulerian-joint.py",
+      "bytes": 4209,
+      "sha256": "4b89aa578b08ff4fa81fca38dfb7744ab7cbbb067bd2a03be133b2480bb1f661"
+    },
+    {
+      "path": "tools/package-archive.py",
+      "bytes": 3444,
+      "sha256": "490f987acd790761d1374ef112e5772f9f88a4d9d0841e2a10303e68d87e9a03"
+    },
+    {
+      "path": "tools/physics/README.md",
+      "bytes": 2554,
+      "sha256": "20e009671d221f3b288afa8d746b083c79c90fa00b50a6441f6c4b77e31d8f89"
+    },
+    {
+      "path": "tools/physics/binary-scalar-moments-through9.json",
+      "bytes": 329365,
+      "sha256": "d38b029e49ab7eaec95d7c51c040908895c71894152f5b42319ad7895fdcc5e6"
+    },
+    {
+      "path": "tools/physics/binary_scalar.py",
+      "bytes": 8743,
+      "sha256": "dd6e94bde47ef8c05ec8b578c4115ba7097df9159ee98ff26ccff11f3879509a"
+    },
+    {
+      "path": "tools/physics/catalogue.py",
+      "bytes": 1878,
+      "sha256": "634e4a7d646ce6b6a0b15d97e31e5a6923cde2461760842977dd76f06760ede6"
+    },
+    {
+      "path": "tools/physics/compute.py",
+      "bytes": 10169,
+      "sha256": "d60fa535bf6efab8f63165e6b175f15ead09d20ff7de40706e272d2d598de550"
+    },
+    {
+      "path": "tools/physics/cumulative-moments-through9.json",
+      "bytes": 11403,
+      "sha256": "6f3aa0b7ee1be2130197ba94f654919f613b602aabe59a1dd049e57eb231d71b"
+    },
+    {
+      "path": "tools/physics/cumulative_moments.py",
+      "bytes": 2989,
+      "sha256": "cb4209062195087a1de2a6736b25f17b2522dca44f28a064f09308e1ab6f77c2"
+    },
+    {
+      "path": "tools/physics/eulerian26-negative-action.json",
+      "bytes": 14589,
+      "sha256": "46e012d308e501d221aefa04fbee09012bd24fa5b515baca5c78877dee3df96d"
+    },
+    {
+      "path": "tools/physics/eulerian3-exact.json",
+      "bytes": 1103,
+      "sha256": "e73894801f65952b7533d9bc2859db745b13e1feb900c9f45bf70ae892e38ab0"
+    },
+    {
+      "path": "tools/physics/eulerian4-exact.json",
+      "bytes": 1421,
+      "sha256": "b23ec9083188aaa1b4131b6c066b67594e8b624fa7ac195002e91dbd54c2095f"
+    },
+    {
+      "path": "tools/physics/eulerian5-exact.json",
+      "bytes": 9040,
+      "sha256": "d99fd9902ecc84311fe778e46a7c8521fa414e6e54161f40e4ed4266df242c18"
+    },
+    {
+      "path": "tools/physics/eulerian6-exact.json",
+      "bytes": 24227,
+      "sha256": "f14aa25fd6d482fab407f7dca653ef3c5d226c513531bceada717d6f839319b4"
+    },
+    {
+      "path": "tools/physics/eulerian7-exact.json",
+      "bytes": 148326,
+      "sha256": "156f350687bc4372ee56cab992055a779d61482e10c68849606b981462d8acf3"
+    },
+    {
+      "path": "tools/physics/eulerian8-exact.json",
+      "bytes": 924693,
+      "sha256": "3034721eb57b70df200280429033bfa731c6a0231efc57a27c05204250c5bbc9"
+    },
+    {
+      "path": "tools/physics/eulerian9-exact.json",
+      "bytes": 11704413,
+      "sha256": "9026a4a5f4a42263d5ae8a6dca2cd7998e7e87d5a35f5fc218e0d27692a1ec8c"
+    },
+    {
+      "path": "tools/physics/figure-data.py",
+      "bytes": 980,
+      "sha256": "dc8eb96279a92ff53071f171cea8cacdd38ff0feb5ec947b50bc3de14cdf4929"
+    },
+    {
+      "path": "tools/physics/lift-averaged-observable-through9.json",
+      "bytes": 485353,
+      "sha256": "299f41968dc6160ad4f4df903b3fe37a0e4c64919965b3214dfce0d7eba41aac"
+    },
+    {
+      "path": "tools/physics/lift-averaged-observable.py",
+      "bytes": 2897,
+      "sha256": "84d0e9b63ed7af79cad14fae392b284413406810e6989872453086f449b4e309"
+    },
+    {
+      "path": "tools/physics/paper-scalar-figure.json",
+      "bytes": 5141,
+      "sha256": "7b436393ced814c389a5f0b4134181d209ce5c80f0c871bf46d1f75d88aa6fbb"
+    }
+  ]
+}

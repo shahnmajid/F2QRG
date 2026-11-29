@@ -1,0 +1,112 @@
+{
+  "n": 13,
+  "checks_passed": [
+    "histogram graph sum",
+    "weighted histogram QLC sum",
+    "positive excess",
+    "cross-run Eulerian and intersection counts",
+    "cross-run triangle-free count",
+    "braiding count",
+    "all-QLC total",
+    "all 18 graph6 examples checked for order, connectedness, even degrees and full dimension",
+    "example dimensions independently checked by directed-triangle connected components"
+  ],
+  "examples": [
+    {
+      "d": 2,
+      "dstar": 1,
+      "graph6": "L?????????^~~~"
+    },
+    {
+      "d": 4,
+      "dstar": 2,
+      "graph6": "L???????C?N}~~"
+    },
+    {
+      "d": 0,
+      "dstar": 0,
+      "graph6": "L???????C?^}^}"
+    },
+    {
+      "d": 6,
+      "dstar": 3,
+      "graph6": "L??????_A?F{~~"
+    },
+    {
+      "d": 8,
+      "dstar": 4,
+      "graph6": "L??????o@wU^R}"
+    },
+    {
+      "d": 3,
+      "dstar": 2,
+      "graph6": "L?AEBJ[vDw]cYU"
+    },
+    {
+      "d": 5,
+      "dstar": 3,
+      "graph6": "L?AEBJ[vDwStMs"
+    },
+    {
+      "d": 7,
+      "dstar": 4,
+      "graph6": "L?AEBJ[vBkLpM["
+    },
+    {
+      "d": 10,
+      "dstar": 5,
+      "graph6": "L????A?W?{JJh}"
+    },
+    {
+      "d": 9,
+      "dstar": 5,
+      "graph6": "L?ACJBXvFKFFmo"
+    },
+    {
+      "d": 11,
+      "dstar": 6,
+      "graph6": "L?`CPaiebhz{zs"
+    },
+    {
+      "d": 12,
+      "dstar": 6,
+      "graph6": "L????B?K?WT^T}"
+    },
+    {
+      "d": 14,
+      "dstar": 7,
+      "graph6": "L???C@_E?KIfi}"
+    },
+    {
+      "d": 13,
+      "dstar": 7,
+      "graph6": "L?`DBHKvEkMqMY"
+    },
+    {
+      "d": 16,
+      "dstar": 8,
+      "graph6": "L??CE@_FAaxUh["
+    },
+    {
+      "d": 18,
+      "dstar": 9,
+      "graph6": "L??ED@_FBetUp["
+    },
+    {
+      "d": 20,
+      "dstar": 10,
+      "graph6": "L?BE@_ojQyJUii"
+    },
+    {
+      "d": 15,
+      "dstar": 8,
+      "graph6": "L?`DA_wY[yCvtg"
+    }
+  ],
+  "QLCs": 34870883156,
+  "star_QLCs": 27274476608,
+  "S13": 0.7821561755687012,
+  "F13": 3.666431493342334e-11,
+  "probability_d1": 0.9412356111514798,
+  "probability_dstar1": 0.9493361890712566
+}
