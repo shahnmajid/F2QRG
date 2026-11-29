@@ -1,0 +1,202 @@
+% BEGIN GENERATED QRG CO-EULERIAN
+\definecolor{qrgC16a34a}{HTML}{16A34A}
+\definecolor{qrgC334155}{HTML}{334155}
+\definecolor{qrgC64748b}{HTML}{64748B}
+\definecolor{qrgC7c3aed}{HTML}{7C3AED}
+\definecolor{qrgC94a3b8}{HTML}{94A3B8}
+\begin{tikzpicture}[x=.008cm,y=-.008cm]
+\path[use as bounding box] (0,0) rectangle (2000,1110);
+% Q04 -> Q06: 24 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (965.020,193.990) .. controls (765.670,185.930) and (568.770,403.200) .. (352.030,286.830);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (591.990,261.860) {24};
+% Q04 -> Q30: 32 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (1014.890,192.690) .. controls (1215.780,174.020) and (1424.220,295.980) .. (1625.110,277.310);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1373.720,282.310) {32};
+% Q20 -> Q30: 48 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (1650.000,815.000) .. controls (1650.000,651.670) and (1650.000,463.330) .. (1650.000,300.000);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1617.000,504.800) {48};
+% Q01 -> Q06: 12 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (950.640,620.340) .. controls (752.760,546.600) and (532.760,426.600) .. (350.020,289.970);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (562.210,480.320) {12};
+% Q01 -> Q07: 12 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (948.320,629.840) .. controls (748.810,605.120) and (672.960,324.910) .. (469.420,280.350);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (699.430,387.120) {12};
+% Q01 -> Q04: 8 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (990.000,593.000) .. controls (990.000,488.330) and (990.000,341.670) .. (990.000,220.000);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (957.000,373.710) {8};
+% Q01 -> Q30: 22 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (1026.870,614.890) .. controls (1210.000,515.000) and (1430.000,395.000) .. (1628.050,286.970);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1363.510,383.430) {22};
+% Q01 -> Q31: 22 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (1029.440,620.570) .. controls (1258.440,536.770) and (1516.780,416.770) .. (1743.290,287.400);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1478.460,474.210) {22};
+% Q01 -> Q20: 16 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (1032.000,634.930) .. controls (1231.360,634.570) and (1394.400,886.270) .. (1625.400,844.450);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1354.000,825.510) {16};
+% Q01 -> Q37: 30 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (1004.400,674.450) .. controls (1028.330,740.000) and (1066.670,845.000) .. (1096.430,926.520);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1028.500,862.910) {30};
+% Q01 -> Q36: 30 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (990.000,677.000) .. controls (990.000,740.000) and (990.000,845.000) .. (990.000,925.000);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (957.000,768.470) {30};
+% Q01 -> Q35: 24 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (950.690,649.790) .. controls (808.330,703.330) and (626.670,771.670) .. (468.400,831.200);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (680.330,796.360) {24};
+% Q01 -> Q34: 24 maps
+\draw[->,>=stealth,draw=qrgC7c3aed,line width=.55pt] (948.820,643.240) .. controls (762.880,680.410) and (542.880,748.750) .. (352.980,830.150);
+\node[anchor=center,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (639.840,680.020) {24};
+% Q01 -> Q01: 2 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (1007.327,672.159) .. controls (1044.428,705.463) and (1074.822,662.047) .. (1030.844,638.574);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1088.300,703.830) {2};
+% Q04 -> Q04: 8 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (998.208,217.553) .. controls (1020.557,244.138) and (1043.703,216.562) .. (1013.635,199.168);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1058.940,252.850) {8};
+% Q06 -> Q06: 24 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (307.447,283.208) .. controls (280.862,305.557) and (308.438,328.703) .. (325.832,298.635);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (340.020,340.850) {24};
+% Q07 -> Q07: 24 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (433.001,254.215) .. controls (406.372,231.909) and (388.368,263.091) .. (421.000,274.999);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (441.300,220.900) {24};
+% Q20 -> Q20: 48 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (1669.661,853.763) .. controls (1703.224,862.729) and (1706.356,826.861) .. (1671.750,829.854);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1739.660,847.840) {48};
+% Q30 -> Q30: 16 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (1672.553,266.792) .. controls (1699.138,244.443) and (1671.562,221.297) .. (1654.168,251.365);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1639.980,209.150) {16};
+% Q31 -> Q31: 16 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (1783.386,290.426) .. controls (1816.041,302.278) and (1822.289,266.822) .. (1787.552,266.790);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1799.650,331.880) {16};
+% Q34 -> Q34: 48 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (307.447,848.208) .. controls (280.862,870.557) and (308.438,893.703) .. (325.832,863.635);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (272.150,908.940) {48};
+% Q35 -> Q35: 48 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (421.000,840.001) .. controls (388.368,851.909) and (406.372,883.091) .. (433.001,860.785);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (441.300,894.100) {48};
+% Q36 -> Q36: 720 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (966.091,947.911) .. controls (932.548,956.930) and (947.762,989.560) .. (976.236,969.661);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (908.430,988.040) {720};
+% Q37 -> Q37: 720 maps
+\draw[->,>=stealth,draw=qrgC64748b,line width=.4pt] (1107.093,973.909) .. controls (1121.807,1005.379) and (1151.293,984.731) .. (1126.752,960.142);
+\node[anchor=center,text=qrgC64748b,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1171.190,957.360) {720};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1008.000,525.000) {\(K_2\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (956.000,491.000) -- (956.000,559.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (956.000,491.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (956.000,559.000) circle[radius=0.0320cm];
+\draw[draw=qrgC16a34a,fill=white,line width=.7pt] (990.000,635.000) circle[radius=0.3200cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (990.000,635.000) {0};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1008.000,85.000) {\(C_4\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (956.000,51.000) -- (990.000,85.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (990.000,85.000) -- (956.000,119.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (956.000,119.000) -- (922.000,85.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (922.000,85.000) -- (956.000,51.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (956.000,51.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (990.000,85.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (956.000,119.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (922.000,85.000) circle[radius=0.0320cm];
+\draw[draw=qrgC16a34a,fill=white,line width=.7pt] (990.000,195.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (990.000,195.000) {0};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (405.500,165.000) {\(K_4\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (353.500,131.000) -- (387.500,165.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (353.500,131.000) -- (353.500,199.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (353.500,131.000) -- (319.500,165.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (387.500,165.000) -- (353.500,199.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (387.500,165.000) -- (319.500,165.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (353.500,199.000) -- (319.500,165.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (353.500,131.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (387.500,165.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (353.500,199.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (319.500,165.000) circle[radius=0.0320cm];
+\draw[draw=qrgC16a34a,fill=white,line width=.7pt] (330.000,275.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (330.000,275.000) {0};
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (445.000,275.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (445.000,275.000) {1};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1650.500,970.000) {\(K_{2,4}\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (1598.500,936.000) -- (1569.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1598.500,936.000) -- (1569.060,953.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1627.940,953.000) -- (1569.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1627.940,953.000) -- (1569.060,953.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1627.940,987.000) -- (1569.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1627.940,987.000) -- (1569.060,953.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1598.500,1004.000) -- (1569.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1598.500,1004.000) -- (1569.060,953.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1598.500,936.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1627.940,953.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1627.940,987.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1598.500,1004.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1569.060,987.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1569.060,953.000) circle[radius=0.0320cm];
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (1650.000,840.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (1650.000,840.000) {0};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1675.500,145.000) {\(K_2\vee2K_2\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (1623.500,111.000) -- (1623.500,179.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1623.500,111.000) -- (1594.060,162.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1623.500,111.000) -- (1594.060,128.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1652.940,128.000) -- (1652.940,162.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1652.940,128.000) -- (1594.060,162.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1652.940,128.000) -- (1594.060,128.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1652.940,162.000) -- (1594.060,162.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1652.940,162.000) -- (1594.060,128.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1623.500,179.000) -- (1594.060,162.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1623.500,179.000) -- (1594.060,128.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1594.060,162.000) -- (1594.060,128.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1623.500,111.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1652.940,128.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1652.940,162.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1623.500,179.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1594.060,162.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1594.060,128.000) circle[radius=0.0320cm];
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (1650.000,275.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (1650.000,275.000) {0};
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (1765.000,275.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (1765.000,275.000) {1};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (375.500,970.000) {\(K_{2,2,2}\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (323.500,936.000) -- (352.940,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (323.500,936.000) -- (323.500,1004.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (323.500,936.000) -- (294.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (323.500,936.000) -- (294.060,953.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (352.940,953.000) -- (352.940,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (352.940,953.000) -- (323.500,1004.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (352.940,953.000) -- (294.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (352.940,953.000) -- (294.060,953.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (352.940,987.000) -- (294.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (352.940,987.000) -- (294.060,953.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (323.500,1004.000) -- (294.060,987.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (323.500,1004.000) -- (294.060,953.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (323.500,936.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (352.940,953.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (352.940,987.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (323.500,1004.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (294.060,987.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (294.060,953.000) circle[radius=0.0320cm];
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (330.000,840.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (330.000,840.000) {1};
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (445.000,840.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (445.000,840.000) {0};
+\node[anchor=west,text=qrgC7c3aed,font={\fontsize{9}{10}\selectfont},inner sep=0pt] at (1065.500,1050.000) {\(K_6\)};
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1016.000) -- (1042.940,1033.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1016.000) -- (1042.940,1067.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1016.000) -- (1013.500,1084.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1016.000) -- (984.060,1067.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1016.000) -- (984.060,1033.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1033.000) -- (1042.940,1067.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1033.000) -- (1013.500,1084.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1033.000) -- (984.060,1067.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1033.000) -- (984.060,1033.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1067.000) -- (1013.500,1084.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1067.000) -- (984.060,1067.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1042.940,1067.000) -- (984.060,1033.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1084.000) -- (984.060,1067.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (1013.500,1084.000) -- (984.060,1033.000);
+\draw[draw=qrgC94a3b8,line width=.45pt] (984.060,1067.000) -- (984.060,1033.000);
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1013.500,1016.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1042.940,1033.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1042.940,1067.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (1013.500,1084.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (984.060,1067.000) circle[radius=0.0320cm];
+\draw[draw=none,fill=qrgC334155,line width=.7pt] (984.060,1033.000) circle[radius=0.0320cm];
+\draw[draw=qrgC16a34a,fill=white,line width=.7pt] (990.000,950.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (990.000,950.000) {0};
+\draw[draw=qrgC64748b,fill=white,line width=.7pt] (1105.000,950.000) circle[radius=0.1840cm];
+\node[anchor=center,text=qrgC334155,font={\fontsize{8}{9}\selectfont},inner sep=0pt] at (1105.000,950.000) {1};
+\end{tikzpicture}
+% END GENERATED QRG CO-EULERIAN

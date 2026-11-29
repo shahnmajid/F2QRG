@@ -1,0 +1,2 @@
+# Optional: only the independent --method sat solver needs this package.
+z3-solver>=4.12,<5

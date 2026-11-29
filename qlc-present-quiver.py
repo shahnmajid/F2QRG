@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Present the full QRG quiver with arrows attached to individual cluster nodes."""
+import argparse,collections,html,json,math
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent
+from qlc_quiver_filter import select_quiver
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--input',type=Path,default=ROOT/'qlc-qrg-quiver6.json')
+parser.add_argument('--output',type=Path,help='HTML output; SVG and layout use the same stem')
+parser.add_argument('--type',choices=('both','eulerian','co-eulerian'),default='both')
+args=parser.parse_args()
+q=select_quiver(json.loads(args.input.read_text()),args.type)
+output=args.output or Path('qlc-qrg-quiver6'+('' if args.type=='both' else '-'+args.type)+'.html')
+if output.suffix!='.html':parser.error('--output must end in .html')
+if output.resolve()==args.input.resolve():parser.error('output must differ from input')
+output.parent.mkdir(parents=True,exist_ok=True)
+nodes={n['id']:n for n in q['nodes']}
+
+alias={'C01':'K₂','C02':'K₃','C03':'C₄','C04':'C₄','C05':'K₄','C06':'C₅','C07':'Butterfly','C08':'G₅,₇','C09':'K₅','C10':'C₆','C11':'G₆,₇','C12':'K₂,₄','C13':'K₂,₄','C14':'G₆,₈','C15':'G₆,₉','C16':'G₆,₁₀','C17':'G₆,₁₁ even','C18':'K₂ ∨ (K₂ ⊔ K₂)','C19':'K₂,₂,₂','C20':'K₂,₂,₂','C21':'K₆'}
+from qlc_quiver_layout import build_svg
+svg,audit=build_svg(q,alias)
+output.with_suffix('.svg').write_text(svg)
+output.with_suffix('.layout.json').write_text(json.dumps(audit,indent=2)+'\n')
+for c in q['clusters']:c['display_name']=alias[c['id']]
+base='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maps between graph QRGs · n ≤ 6</title><style>
+body{font-family:system-ui,sans-serif;margin:0;color:#1e293b;background:#f8fafc}header{padding:24px 32px;background:white;border-bottom:1px solid #e2e8f0}h1{font-size:25px;margin:0 0 8px}p{line-height:1.5}main{display:grid;grid-template-columns:minmax(500px,1fr) 390px;gap:16px;padding:20px}.canvas{overflow:auto;background:white;border:1px solid #e2e8f0;border-radius:12px;max-height:82vh}aside{background:white;padding:20px;border:1px solid #e2e8f0;border-radius:12px;max-height:77vh;overflow:auto}button,select,input{font:inherit}button{padding:6px 10px;border:1px solid #cbd5e1;border-radius:6px;background:#fff;cursor:pointer}.qrg-node,.bundle,.cluster{cursor:pointer}.qrg-node:hover circle{stroke:#f97316}table{border-collapse:collapse;width:100%;font-size:12px}td,th{padding:6px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}.muted{color:#64748b;font-size:13px}.stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:14px}.stats strong{font-size:21px}.toolbar{padding:12px 20px;background:white;display:flex;gap:18px;align-items:center}.map{font-family:monospace;font-size:12px;word-break:break-word}.node-list button{margin:3px}.selected circle{stroke:#f97316!important;stroke-width:4!important}@media(max-width:900px){main{display:block}.canvas{max-height:65vh}aside{margin-top:16px;max-height:none}}@media print{aside,.toolbar{display:none}main{display:block;padding:0}.canvas{overflow:visible;max-height:none;border:0}.canvas svg{width:100%}}
+</style><header><h1>Maps between quantum Riemannian geometries over F₂</h1><p>Geometric arrows are vertex maps ψ: W → V. Their induced form pullbacks go Ω(V) → Ω(W). Each circle is an individual star-preserving QLC; boxes group a graph and its σ. Arrows now attach to their exact source and target nodes. Labels count parallel vertex maps. Select a node to inspect incoming or outgoing maps, or click an arrow for its maps.</p><div class="stats"><span><strong>NODE_COUNT</strong> QRG nodes</span><span><strong>CLUSTER_COUNT</strong> clusters</span><span><strong>ARROW_COUNT</strong> maps</span><span><strong>NONISO_COUNT</strong> non-isomorphisms</span></div></header><div class="toolbar"><label>Zoom <input id="zoom" type="range" min="35" max="150" value="75"></label><label><input id="isos" type="checkbox"> Show isomorphisms and automorphism loops</label><button id="all">Node catalogue</button><span class="muted">Green ring: flat · filled circle: α ≠ 0</span></div><main><div class="canvas">SVG</div><aside id="detail"></aside></main><script id="data" type="application/json">DATA</script><script>
+const data=JSON.parse(document.getElementById('data').textContent),nodes=Object.fromEntries(data.nodes.map(n=>[n.id,n])),clusters=Object.fromEntries(data.clusters.map(c=>[c.id,c]));let selection=null,page=0,direction='out';
+const h=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const detail=document.getElementById('detail');
+function mapTable(arrows){const visible=arrows.filter(e=>document.getElementById('isos').checked||!e.isomorphism),chunk=(page=Math.min(page,Math.max(0,Math.ceil(visible.length/30)-1)),visible.slice(page*30,page*30+30));return `<p>${visible.length} displayed maps. ${arrows.length} including isomorphisms.</p><table><tr><th>Arrow</th><th>ψ(0), ψ(1), …</th></tr>${chunk.map(e=>`<tr><td>${e.source} → ${e.target}${e.identity?' (id)':e.isomorphism?' (iso)':''}</td><td class="map">[${e.psi.join(', ')}]</td></tr>`).join('')}</table>${visible.length>30?`<p><button onclick="changePage(-1)">Previous</button> ${page+1}/${Math.ceil(visible.length/30)} <button onclick="changePage(1)">Next</button></p>`:''}`}
+function changePage(step){page=Math.max(0,page+step);render()}
+function catalogue(){selection={kind:'all'};page=0;render()}
+function selectNode(id){selection={kind:'node',id};page=0;direction='out';render()}
+function setDirection(value){direction=value;page=0;render()}
+function selectCluster(id){selection={kind:'cluster',id};page=0;render()}
+function selectBundle(source,target){selection={kind:'bundle',source,target};page=0;render()}
+function render(){document.querySelectorAll('.iso-bundle').forEach(e=>e.style.display=document.getElementById('isos').checked?'':'none');document.querySelectorAll('.bundle').forEach(e=>{const related=selection?.kind==='node'&&(e.dataset.source===selection.id||e.dataset.target===selection.id);e.style.opacity=selection?.kind==='node'?(related?'1':'0.18'):'1';});document.querySelectorAll('.qrg-node').forEach(e=>e.classList.toggle('selected',selection?.kind==='node'&&e.dataset.node===selection.id));if(!selection||selection.kind==='all'){detail.innerHTML=`<h2>Node catalogue</h2><p class="muted">All retained solutions are shown. There are ${data.summary.qrg_isomorphism_classes} QRG isomorphism classes in this view.</p><table><tr><th>Node</th><th>Graph / q</th><th>α parameters</th></tr>${data.nodes.map(n=>`<tr><td><button onclick="selectNode('${n.id}')">${n.id}</button></td><td>${h(clusters[n.cluster].display_name)} / ${n.q}</td><td>${n.alpha_parameters.join('')||'∅'}</td></tr>`).join('')}</table>`;return}
+if(selection.kind==='node'){let n=nodes[selection.id],c=clusters[n.cluster],out=data.arrows.filter(e=>e.source===n.id),inc=data.arrows.filter(e=>e.target===n.id);detail.innerHTML=`<h2>${n.id} · ${h(c.display_name)}</h2><p>Cluster ${c.id}; q=${n.q}; α parameters (${n.alpha_parameters.join(', ')})</p><p>${n.flat?'Flat':'Nonzero curvature'}. Raw solution ${n.solution_number}; graph6 <code>${h(n.graph6)}</code>.</p><p class="muted">Nonzero directed-edge α coordinates: ${h(n.alpha_true_edges.map(e=>e.join('→')).join(', ')||'none')}.</p><h3>Vertex maps</h3><p><button onclick="setDirection('out')">Outgoing (${out.length})</button> <button onclick="setDirection('in')">Incoming (${inc.length})</button></p><p>${direction==='in'?'Incoming':'Outgoing'} maps; totals above include isomorphisms.</p>${mapTable(direction==='in'?inc:out)}`;return}
+if(selection.kind==='bundle'){const a=nodes[selection.source],b=nodes[selection.target],arrows=data.arrows.filter(e=>e.source===a.id&&e.target===b.id);detail.innerHTML=`<h2>${a.id} → ${b.id}</h2><p>${h(clusters[a.cluster].display_name)} → ${h(clusters[b.cluster].display_name)}</p>${mapTable(arrows)}`;return}
+const c=clusters[selection.id];detail.innerHTML=`<h2>${c.id} · ${h(c.display_name)}</h2><p>n=${c.n}; q=${c.q}; ${c.alpha_dimension} independent star-preserving α parameters.</p><div class="node-list">${c.nodes.map(id=>`<button onclick="selectNode('${id}')">${id}</button>`).join('')}</div><p>Graph6: <code>${h(c.graph6)}</code></p><p>α basis (nonzero directed edges):</p>${c.alpha_basis.map((b,i)=>`<p class="map">t${i+1}: ${h(b.map(e=>e.join('→')).join(', '))}</p>`).join('')||'<p>α = 0.</p>'}`}
+document.querySelectorAll('.qrg-node').forEach(e=>e.onclick=ev=>{ev.stopPropagation();selectNode(e.dataset.node)});document.querySelectorAll('.cluster').forEach(e=>e.onclick=()=>selectCluster(e.dataset.cluster));document.querySelectorAll('.bundle').forEach(e=>e.onclick=()=>selectBundle(e.dataset.source,e.dataset.target));document.getElementById('zoom').oninput=e=>document.querySelector('.canvas svg').style.width=(2000*e.target.value/100)+'px';document.getElementById('isos').onchange=()=>{page=0;render()};document.getElementById('all').onclick=catalogue;document.querySelector('.canvas svg').style.width='1500px';catalogue();
+</script></html>'''
+for token,key in [('NODE_COUNT','nodes'),('CLUSTER_COUNT','clusters'),('ARROW_COUNT','arrows'),('NONISO_COUNT','nonisomorphisms')]:
+ base=base.replace(token,str(q['summary'][key]))
+output.write_text(base.replace('SVG',svg).replace('DATA',json.dumps(q,separators=(',',':'))))
+print('Saved SVG and self-contained HTML quiver atlas')
