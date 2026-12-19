@@ -1,4 +1,4 @@
-# Graph quantum Riemannian geometries over F₂
+# Quantum Riemannian geometries on graphs in characteristic $p$
 
 Python programs and data accompanying Shahn Majid's paper. They enumerate
 QLCs, count their moduli and flatness, produce readable catalogues, and
@@ -6,7 +6,23 @@ construct maps between star-preserving QRGs. Graph counts are up to graph
 isomorphism. Connection counts are assignments on one graph representative,
 **before quotienting by graph automorphisms**.
 
-## What is included
+## Section 8 and Tables 3–6
+
+[Finite-field programs and catalogues](finite-fields/README.md) cover unit,
+edge-symmetric and directed metrics. [Summary counts](finite-fields/data/counts.csv)
+and [counts by graph](finite-fields/data/by-graph.csv) can be read directly.
+To recompute them from the metric, braiding and alpha data, run
+
+```sh
+python3 finite-fields/read_catalogue.py
+python3 finite-fields/read_catalogue.py --metrics symmetric --by-graph
+```
+
+The reader uses only the standard library. The finite-field solvers require
+z3-solver. The [guide](Python_doc.pdf) covers the binary programs on pages
+1–13 and the finite-field extension on pages 14–15.
+
+## Binary programs and data
 
 - `qlc-enumerator.py`: complete solution JSONL, including curvature. The default
   linear method uses the classification; `--method sat` is an independent solver.
@@ -31,7 +47,7 @@ isomorphism. Connection counts are assignments on one graph representative,
 
 ## Requirements
 
-Use **Python 3.12 or later** on 64-bit macOS or Linux. The default algorithms
+Use **Python 3.12 or later** on 64-bit macOS or Linux. The default binary algorithms
 use only its standard library. The supplied `geng`, `labelg` and nauty library
 are for Apple Silicon Macs. Other platforms can build the supplied nauty 2.8.9
 source with a C compiler and make:
@@ -110,7 +126,7 @@ those runs with their original files.
 
 The nine-vertex raw archive contains 273,192 completed graph blocks and
 19,323 QLCs, of which 5,341 are star-preserving. It is distributed separately
-as `qlc_raw9.jsonl.gz` under release assets, with exact sizes and SHA-256 hashes
+as [qlc_raw9.jsonl.gz](https://github.com/shahnmajid/F2QRG/releases/tag/v1.0) under release assets, with exact sizes and SHA-256 hashes
 in `data/archive9-manifest.json`. After downloading it into this folder:
 
 ```sh
@@ -161,8 +177,7 @@ against their histograms and each other.
 Project code is MIT licensed. See `LICENSE` and `THIRD_PARTY_NOTICES.txt`.
 Nauty retains its Apache 2.0 licence and copyright notices. Please cite the
 accompanying paper when using the code or data. `CITATION.cff` provides the
-software citation. Publication steps still requiring the repository address
-are listed in `PUBLISHING.md`.
+software citation. See [PUBLISHING.md](PUBLISHING.md) for the packaging instructions.
 
 ### Joint moduli counts
 
