@@ -1,0 +1,75 @@
+FIXED-FIELD DESCENT FOR COMPLETE-GRAPH STAR-QLCs
+13 December 2026
+
+Theorem. Let k be a field with involution, with fixed field k0. For K_n,
+n>=5, with the unit metric and Omega_min, every star-preserving QLC has
+all sigma and alpha coefficients in k0. Consequently passage from Fp
+to Fp^2 with Frobenius introduces no new star-QLCs on K_n for n>=5.
+
+Proof.
+1. Torsion gives sigma_(x,z)=-I+1 L_(x,z)^T. Write L_xyz for the
+coefficient attached to (x,y,z), and H_a=sum_(j!=a) L_aja.
+For any three-path (a,b,c,d), a!=d, the inner metric coefficient is
+
+ delta_bd-delta_ac(1-H_a)+L_bad
+       -sum_(j!=a,c) L_jad L_ajc.
+
+For c=a, comparing b shows that L_bad+delta_bd is independent of b.
+Thus L_xyz=r_yz-delta_xz, with r indexed by directed edges, and
+
+ r_da-1=(H_a-1)(r_ad-1),    H_a=sum_(j!=a)(r_ja-1).             (1)
+
+2. On the return block at a, the star condition gives
+
+ (bar(H_a)-1)(H_a-1)=1,
+ (bar(H_a)-1)(r_da-1)=bar(r_da)-1.
+
+Combining with (1) gives r_ad=bar(r_da). On a non-return block
+the star condition becomes
+
+ r_xy=T_xz r_yz   (x,y,z distinct),
+ T_xz=sum_(u!=x,z) r_xu-1 != 0.                               (2)
+
+The nonzero condition follows from invertibility of the reversed block.
+If any r_xy=0, equation (2) and Hermitian symmetry propagate this to
+every edge, and all sigma coefficients are already fixed.
+
+3. Otherwise fix a vertex a and let W=V minus {a}. Put
+v_y=r_ya and u_x=T_xa. Equation (2) gives r_xy=u_x v_y for
+distinct x,y in W. Hermitian symmetry implies
+
+ u_x/bar(v_x)=overline(u_y/bar(v_y))  (x!=y in W).
+
+Since |W|>=4, these ratios equal one common nonzero real scalar c.
+Hence r_xy=c bar(v_x) v_y. In (2), taking a as the intermediate
+vertex gives T_xz=v_x/bar(v_z). Taking instead y in W minus {x,z}
+therefore gives, with rho_y=v_y/bar(v_y),
+
+ rho_y=rho_x rho_z  (x,y,z distinct in W).
+
+For any y,w in W choose distinct x,z outside {y,w}. This shows
+rho_y=rho_w. Their common value rho obeys rho=rho^2 and is nonzero,
+so rho=1. Thus all v_y and all r_xy are real, including edges to a.
+This proves fixed-field descent of sigma. No characteristic restriction
+was used.
+
+4. Torsion gives alpha(omega_xy)=a_xy P_xy. The alpha metric
+coefficient on (a,b,c,a), for distinct a,b,c, is
+
+ a_ac-a_ba+sum_(j!=a,c) r_jc a_ja=0.                          (3)
+
+Comparing b and then c (n>=4 suffices here) shows that a_ba is
+independent of b!=a. Write it b_a, so a_xy=b_y. Define
+s_ca=-1+sum_(j!=c,a) r_ja. Equation (3) is then
+
+ b_a+s_ca b_c=0.                                             (4)
+
+The second star condition is b_a+s_ca bar(b_c)=0. The scalar s_ca
+is the eigenvalue on the path-sum vector of the invertible (c,a)
+block, hence is nonzero. Subtracting (4) proves b_c=bar(b_c).
+Thus alpha is also defined over the fixed field.
+
+Computational use. In star-only searches on a complete graph of order
+at least five with unit metric, it is valid to enumerate star-compatible
+sigmas over the fixed prime field and then analyse alpha over the requested
+extension field. This restriction is not used for other graphs or metrics.
