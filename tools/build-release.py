@@ -7,6 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def included(p):
     r=p.relative_to(ROOT)
     if any(part in {'__pycache__','.venv','.git'} for part in r.parts): return False
+    if r.parts[:2]==('finite-fields','results'): return False
     if r.parts[:2] in [('tests','work'),('nauty','build')]: return False
     if r.parts[0]=='release-assets' and p.suffix=='.gz': return False
     if p.name=='MANIFEST.json': return False
@@ -18,7 +19,7 @@ def main():
     files=sorted(p for p in ROOT.rglob('*') if p.is_file() and included(p))
     records=[dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in files]
     manifest=ROOT/'MANIFEST.json'
-    manifest.write_text(json.dumps(dict(version='2026.11.29',description='Code ZIP contents; large archive supplied separately.',files=records),indent=2)+'\n')
+    manifest.write_text(json.dumps(dict(version='2026.12.19',description='Code ZIP contents; large archive supplied separately.',files=records),indent=2)+'\n')
     output=ROOT.parent/'qlc-github-code.zip'
     temporary=output.with_suffix('.zip.tmp')
     with zipfile.ZipFile(temporary,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
