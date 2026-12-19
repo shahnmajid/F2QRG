@@ -1,3 +1,28 @@
+# Finite-field checks — 19 December 2026
+
+Run from finite-fields with Python 3.14 and z3-solver 5.1.0.
+
+- All 33 tests in python -m unittest discover -v passed. The additional
+  test_unit8_reductions.py checked K(4,4) and K(2,2,2,2) against the
+  catalogue over all eight field orders from 3 through 25 in Table 3.
+- The catalogue reader recomputed the totals from 620 unit, 29,221
+  symmetric and 32,375 directed records. These are separate collections
+  with overlapping cases. Counts restore the common real scalings.
+- The 36 unit rows, 12 edge-symmetric rows and 8 directed rows agree with
+  Tables 3, 4 and 6. Graph isomorphism matching of the 46 drawings in
+  Table 5 checked the supporting graphs, metric counts and four averages
+  for each field. See finite-fields/data/graph-key.csv.
+- The six-vertex directed scan over the field of order five includes
+  26,533 supporting metrics before the four common scales. G and G_star
+  are both 28. Totals are M = 106132, M_star = 93844, B = 159604,
+  B_star = 94044, Q = 11869412 and Q_star = 637596.
+- The guide's serial C6 example, three-field unit scan at order five and
+  symmetric scan at order four completed. The six-cycle catalogue example
+  reconstructs an inner connection and verifies its tensor equations.
+
+The large scans are represented by their completed results. The checks
+above use the recorded families and smaller independent runs.
+
 # Release checks — 25 November 2026
 
 Tested on Apple Silicon macOS with Python 3.14 and the supplied nauty 2.8.9

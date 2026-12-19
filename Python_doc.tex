@@ -11,17 +11,17 @@
 \newcommand{\ten}{\otimes_A}
 \allowdisplaybreaks
 \setlength{\emergencystretch}{2em}
-\title{Python scripts and catalogue\\Supplementary documentation for graph QRGs over $\F_2$}
+\title{Python scripts and catalogue\\Supplementary documentation for graph QRGs in characteristic $p$}
 \author{Shahn Majid\\[4pt]
 \small School of Mathematical Sciences\\
 \small Queen Mary University of London\\
 \small London E1 4NS\\[3pt]
 \small\href{mailto:s.majid@qmul.ac.uk}{\texttt{s.majid@qmul.ac.uk}}}
-\date{29 November 2026}
+\date{19 December 2026}
 \begin{document}
 \maketitle
 This document accompanies \emph{Quantum Riemannian geometries on
-graphs over $\F_2$}. It describes the Python programs, archive formats,
+graphs in characteristic $p$}. It describes the Python programs, archive formats,
 reproduction commands and catalogue identifiers. All graph counts are up to
 isomorphism. Connection counts are assignments on one representative of each
 graph. The \texttt{data/} directory contains statistical summaries used in
@@ -30,6 +30,8 @@ The completed nine-vertex solution archive is supplied as a compressed
 release asset. Its checksum and validation summary are in
 \path{data/archive9-manifest.json}. Smaller sample reports are in
 \texttt{examples/}.
+For Section~8 of the paper, see Section~\ref{sec:finite-fields}
+below and the \path{finite-fields/} directory.
 \tableofcontents
 \clearpage
 \section{Enumeration and reporting}
@@ -800,5 +802,114 @@ This requires nauty's \texttt{geng}. Every edge curvature is checked
 by exact dual optimisation, minimum-cost transport and edge reversal.
 Per-graph moments are rational, and Boltzmann weights are evaluated
 numerically. The directory's README describes all files and commands.
+
+\clearpage
+\section{Other finite fields}\label{sec:finite-fields}
+
+The directory \path{finite-fields/} contains the programs and catalogues
+for Section~8 of the paper. Run the commands below from that directory.
+Reading the catalogue requires only Python~3.12 or later.
+
+\subsection{Reproducing Tables 3--6}
+
+\begin{verbatim}
+python3 read_catalogue.py
+python3 read_catalogue.py --metrics symmetric --by-graph
+python3 read_catalogue.py --metrics directed --n 6 --field 5
+\end{verbatim}
+The first command recomputes \path{data/counts.csv}. The second
+gives the numerators and denominators for Table~5. Match the order
+and \path{graph_id} with \path{data/graph-key.csv} for the graph names.
+The third selects the six-vertex directed row over $\F_5$.
+For example, it gives $G=G_*=28$, $M=106132$, $M_*=93844$,
+$B=159604$, $B_*=94044$, $Q=11869412$ and $Q_*=637596$.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+File in \path{data/} & Orders & Field orders\\
+\midrule
+\path{unit.jsonl.gz} & 5--8 & $2,3,4,5,7,9,11,13,25$\\
+\path{symmetric.jsonl.gz} & 2--8 & $3,5,9$\\
+\path{directed.jsonl.gz} & 5--6 & $3,5,9$\\
+ & 7 & $3,9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each compressed JSON Lines file contains one record per supporting
+metric, up to common nonzero scale, on one representative of each
+connected graph. The directed catalogue includes edge-symmetric metrics.
+The graph indices start at zero in the order of \texttt{graphs(n)}.
+For the unit metric use scale one. For variable metrics the first arrow
+has weight one and each record represents $p-1$ metrics. The weights
+lie in $\F_p^\times$ also over $\F_{p^2}$.
+
+The columns $G,M,B,Q$ count supporting graphs, supporting metrics,
+metric--braiding pairs and connections respectively. A subscript $*$
+restricts the counts to those supporting or defining a $*$-preserving
+connection. Scaling multiplies $M,B,Q$ and their starred counterparts
+by $p-1$. Each graph counts once whenever it contributes.
+For Table~5 divide each of $B,B_*,Q,Q_*$ by $M$ on the graph in question.
+
+\subsection{Recovering a connection}
+
+For example, extract the directed records on $C_6$ over $\F_5$ by
+\begin{verbatim}
+python3 read_catalogue.py --metrics directed --n 6 --field 5 \
+    --graph-id 18 --records > cycle.jsonl
+\end{verbatim}
+Each record gives the order, field size, graph index, undirected edges,
+metric and a list \texttt{families} with one entry per braiding.
+Order arrows and composable two-paths lexicographically. The metric
+uses the arrow order. The array \texttt{lambda} uses the two-path
+order and gives
+\[
+ \sigma(\omega_{xyz})=-\omega_{xyz}
+       +L_{xyz}\sum_{u:x\to u\to z}\omega_{xuz}.
+\]
+For \path{alpha_basis} use the subsequence of arrows $x\to y$
+in triangles. A vector in its span gives
+$\alpha(\omega_{xy})=a_{xy}\sum_{u:x\to u\to y}\omega_{xuy}$.
+On all other arrows $\alpha$ vanishes.
+An empty basis gives just the inner connection. For a $*$-compatible
+braiding, \path{star_alpha_basis} gives a basis over $\F_p$ for the
+$*$-preserving choices. Otherwise this field is \texttt{null}.
+For field order $q$ and respective dimensions $d,d_*$ the contributions
+are $q^d$ and $p^{d_*}$, with zero starred contribution in the null case.
+
+In quadratic extensions the integer $a+pb$ encodes $a+bw$ with
+$0\le a,b<p$. Here $w^2=w+1$ for $\F_4$ and $w^2=2$ for $\F_9,\F_{25}$.
+The involution is Frobenius on extensions and the identity on prime fields.
+
+\subsection{Running the solvers}
+
+Install the solver in a virtual environment on macOS or Linux.
+\begin{verbatim}
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python qlc_finite_fields.py --field 5 --graph C6 --metrics unit \
+    --curvature --output results/cycle.jsonl
+python qlc_unit_scan.py --n 5 --fields 3 5 9 --workers 2 \
+    --output results/unit5.sqlite
+python qlc_ff_scan.py --n 4 --field 3 --metrics symmetric \
+    --square-reduction --workers 2 --output results/sym4.sqlite
+\end{verbatim}
+The serial program solves the braiding equations and computes both
+$\alpha$-spaces by linear algebra. The optional curvature calculation
+is subject to \texttt{--max-alpha}. The parallel unit scan stores
+one result per graph and field, using the classification on complete
+graphs of order at least five. The variable-metric scan also accepts
+\texttt{--metrics directed}. The square reduction identifies opposite
+weights in the symmetric case and solves the linear square equations
+in the directed case.
+
+To resume, repeat the same command with the same output path.
+A positive \texttt{--timeout} limits the solver time per metric
+in seconds. Use \texttt{--timeout 0} for unlimited time. Check
+\texttt{complete} in the run summary before using totals.
+The \path{finite-fields/README.md} describes the database tables,
+field comparisons and exact reductions for the larger examples.
 
 \end{document}

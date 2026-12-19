@@ -1,5 +1,5 @@
 {
-  "version": "2026.11.29",
+  "version": "2026.12.19",
   "description": "Code ZIP contents; large archive supplied separately.",
   "files": [
     {
@@ -9,8 +9,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 314,
-      "sha256": "8426ad454010bdcd591cc667459a0b2cbe878ec15ea3c4b7727f0dcc74ed8521"
+      "bytes": 356,
+      "sha256": "dd56393d2bb9fc2066983f1f76694f8c749854f1b54f9cbffe7a3e0df75bc0bd"
     },
     {
       "path": "LICENSE",
@@ -19,33 +19,33 @@
     },
     {
       "path": "PUBLISHING.md",
-      "bytes": 1590,
-      "sha256": "b1e56aefaa0282c844c8cab31da5205fe621a6d3680687928946fa73eb4b4b0d"
+      "bytes": 1270,
+      "sha256": "a3731fdaa8d5cd161d34538c69625e7d8cf5c4fe8710d4cc84dd673f93f21fd9"
     },
     {
       "path": "Python_doc.pdf",
-      "bytes": 376444,
-      "sha256": "dd546cd528b7a73ae17429ebe31b3abc78adb9eb4b06e3a5236f8c39239697db"
+      "bytes": 383687,
+      "sha256": "795d5268fd527f937f5edc2cb39e26fd7fcd327d1ddf5e18486fa71d4ac20aec"
     },
     {
       "path": "Python_doc.tex",
-      "bytes": 51102,
-      "sha256": "509e5f3c0c992e5dafb5473db6c1416563c9480a46232f61deb5759eaaa14520"
+      "bytes": 56069,
+      "sha256": "0efee6a50377ff318edad4bfe10e39e6407504996f795fd73173979b8cf1bd64"
     },
     {
       "path": "README.md",
-      "bytes": 7982,
-      "sha256": "7a15e5bc15544ea9c7b5ddd152b6027a83b1dc7cbf52ec81020c2da6ca220e3e"
+      "bytes": 8711,
+      "sha256": "55bdf6e452f9edcf3a5ce70321016492779272655481dd957e2c5b210fc6c654"
     },
     {
       "path": "TESTED.md",
-      "bytes": 3339,
-      "sha256": "11e15c4e9a434e8560fd205d3c0b708959a8e78e9c5de6a35e309bca431b567d"
+      "bytes": 4746,
+      "sha256": "0cb9c2e41c63776747e130dcd59534588317ba0617b583822cf6dcee7cce5c17"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
-      "bytes": 731,
-      "sha256": "1d127056b7d93b9512e106de172c1c0a6bab30ddcd02b9db6f58fda77bcbb0d7"
+      "bytes": 782,
+      "sha256": "7e00dd5ab9390818a379fa01ad2852592da2f41cc7cd1479c333cbb4902ee332"
     },
     {
       "path": "checks/eulerian-full13-validation.json",
@@ -263,6 +263,191 @@
       "sha256": "65b75512c0416dd825eb24e91cbe56a5a4aa7fea1ec26114072690edf17a9054"
     },
     {
+      "path": "finite-fields/README.md",
+      "bytes": 8405,
+      "sha256": "096bb3e28b664858e8654593341de465fca64b91c9e59f7a38b2ae8d42ee5d94"
+    },
+    {
+      "path": "finite-fields/check_complete_unit_rows.py",
+      "bytes": 6848,
+      "sha256": "934d326d5645ebd9ac6cd1069ab2865fb6c18ca12eed704599a9fe27720f786c"
+    },
+    {
+      "path": "finite-fields/classify_directed_complete.py",
+      "bytes": 2762,
+      "sha256": "edc67781d0514a0756b31e9ea608addfc711434e0628187234efa91e7074b5c0"
+    },
+    {
+      "path": "finite-fields/compare_unit_fields.py",
+      "bytes": 2927,
+      "sha256": "308bc18e513e95c3cc0b51c69a36e24230ce0b2e50cdf372108c162ea1716d4a"
+    },
+    {
+      "path": "finite-fields/complete-graph-fixed-field-20261213.txt",
+      "bytes": 3055,
+      "sha256": "eab7a63c9419bffc2c7c59d776a1de3d5b5b25c5adbad875caad021d52b7a866"
+    },
+    {
+      "path": "finite-fields/complete_unit8_cases.py",
+      "bytes": 7797,
+      "sha256": "4e0d29cdf7675694827be5cf006c1b54648aa1af9a87dab36753c753d9ab7d94"
+    },
+    {
+      "path": "finite-fields/complete_unit_classification.py",
+      "bytes": 2929,
+      "sha256": "4ecf513c601397192823d43dc6ce3d6e3a37cd0745164192ac325e7a83a5fe5f"
+    },
+    {
+      "path": "finite-fields/data/by-graph.csv",
+      "bytes": 105461,
+      "sha256": "9812625d2c088acf0de1f9d10387e20ff7b3f86bf50f9626f7dfeb6c2151e48d"
+    },
+    {
+      "path": "finite-fields/data/counts.csv",
+      "bytes": 2372,
+      "sha256": "7d603b9466a17f6d9741e6ed3b436672d808a4edf23fff63a88c28eed8a06897"
+    },
+    {
+      "path": "finite-fields/data/directed.jsonl.gz",
+      "bytes": 777911,
+      "sha256": "a9f20eeb18fba559fd7bbfbaa0fd37f7573f25cb66add75d79993a2c53e12148"
+    },
+    {
+      "path": "finite-fields/data/graph-key.csv",
+      "bytes": 786,
+      "sha256": "6354d5de44f9e15ddecacbfa637eafbdefb6e3121f95240b54357e73a31ff09e"
+    },
+    {
+      "path": "finite-fields/data/symmetric.jsonl.gz",
+      "bytes": 1655659,
+      "sha256": "c30cf1130120d06b48e8b3245cb7a5c892a3440a38a97b164e62eb4ec513be6c"
+    },
+    {
+      "path": "finite-fields/data/test-cases.json.gz",
+      "bytes": 8741,
+      "sha256": "6ce66a4d3db1d4ef203dc5fd4725c5e819a35ccf57e81176afc46fa08a324064"
+    },
+    {
+      "path": "finite-fields/data/unit.jsonl.gz",
+      "bytes": 32509,
+      "sha256": "36e55103c0ffb277abf86614c53a8fb344738437e7c3609825922361f769fd28"
+    },
+    {
+      "path": "finite-fields/directed-square-reduction-20261215.txt",
+      "bytes": 1870,
+      "sha256": "d1c05cd81ddd967b44f7129de7dfa0390c5d94001fd236330da937cc05075e29"
+    },
+    {
+      "path": "finite-fields/directed_metric_reduction.py",
+      "bytes": 2388,
+      "sha256": "65cb3bc7b51482e8875ea4d87613115a26fbec31a413d488fb06f7b00e367b0a"
+    },
+    {
+      "path": "finite-fields/graphs6.json",
+      "bytes": 50675,
+      "sha256": "3c1970ad0f0d8be78523852bf72e62faa267bf494701a5ee174eb4e0b861d4b6"
+    },
+    {
+      "path": "finite-fields/graphs7.json",
+      "bytes": 82103,
+      "sha256": "1014295057a1d5b0d262ee80f2230bb48e9e58564f371a47991b60df3d50e256"
+    },
+    {
+      "path": "finite-fields/graphs8.json",
+      "bytes": 1295061,
+      "sha256": "14b3d7dcab726edbb796dc5d7a31f886d2391bff1d4eff10a5a487517fcb79b1"
+    },
+    {
+      "path": "finite-fields/qlc_ff_scan.py",
+      "bytes": 20392,
+      "sha256": "1fe06dda2c552392e52d09017903bc0ff9cead77cb06879dece59b618b73f776"
+    },
+    {
+      "path": "finite-fields/qlc_ff_summary.py",
+      "bytes": 1908,
+      "sha256": "b2abe1673a5df8b31ae2f79d44710cdf401f8fed67b2f0e0e7203818b8e99837"
+    },
+    {
+      "path": "finite-fields/qlc_finite_fields.py",
+      "bytes": 31466,
+      "sha256": "934aa809e5cb5b90ff7215d4e5d27d8109a623ae824e57c5a70120cb3b8ef75b"
+    },
+    {
+      "path": "finite-fields/qlc_unit_scan.py",
+      "bytes": 13829,
+      "sha256": "26d4e1c66d159365b926b3b61ab0fbd8fdc6c7edd1ae868a78d03c30e51166be"
+    },
+    {
+      "path": "finite-fields/read_catalogue.py",
+      "bytes": 4300,
+      "sha256": "caba750e9c44723bc693d7e120b77da707433ab9e5d8bb03664c755334d840f4"
+    },
+    {
+      "path": "finite-fields/requirements.txt",
+      "bytes": 16,
+      "sha256": "dd5be811f2574dfee15821ebfa6859f4743a8f61db2d94f28901a1e0069780c7"
+    },
+    {
+      "path": "finite-fields/run_comparisons.py",
+      "bytes": 7708,
+      "sha256": "e9217caf11d631f45c4435eccc245700235c7f94384cd521afc58b9d804cb730"
+    },
+    {
+      "path": "finite-fields/sigma_prime_coordinates.py",
+      "bytes": 2781,
+      "sha256": "087b80c7198451b89c9cb65d2cea5fd5cf5bb6f9c21e1edc4a8cab0f2e0a6ae9"
+    },
+    {
+      "path": "finite-fields/symmetric-square-reduction-20261215.txt",
+      "bytes": 2788,
+      "sha256": "fbcc9e0b19524a40ad6a0965c3baa6947cf87fa200171a6d58d17132dbabf136"
+    },
+    {
+      "path": "finite-fields/test_catalogue.py",
+      "bytes": 1156,
+      "sha256": "f4e351792bd4797d0b7c25c9b5aa2c6f1095a1499d9db71ea124d371696376d5"
+    },
+    {
+      "path": "finite-fields/test_directed_kn.py",
+      "bytes": 3361,
+      "sha256": "5d71739c12bd118e227b1fadd11e9a7e89f63396eea19f4e28501425416f0925"
+    },
+    {
+      "path": "finite-fields/test_directed_metric_reduction.py",
+      "bytes": 3093,
+      "sha256": "c81a2d7cfa6b612aba845dc573e97e06bcdfc3528c39b497e9aeb2aea866ef54"
+    },
+    {
+      "path": "finite-fields/test_finite_fields.py",
+      "bytes": 13662,
+      "sha256": "380482fffd77e8e3d0bfa82f8ae7e384cc10adfa65aad45872b3b9b530688886"
+    },
+    {
+      "path": "finite-fields/test_sigma_prime_coordinates.py",
+      "bytes": 1395,
+      "sha256": "fff0ceb49b52e0eb6c10a9abd7f2bddeea11791bcba043728573d63f65e6b149"
+    },
+    {
+      "path": "finite-fields/test_square_reduction.py",
+      "bytes": 3826,
+      "sha256": "49845fac34f24e08d6a0bf142809e86d202cd81abd0483a531d21a736cd23ec7"
+    },
+    {
+      "path": "finite-fields/test_unit8_reductions.py",
+      "bytes": 3331,
+      "sha256": "b0f4a747681deffae05084ffbf4f9be75237cc0fc7ed1eb4979fa93587c7c718"
+    },
+    {
+      "path": "finite-fields/test_unit_scan.py",
+      "bytes": 12768,
+      "sha256": "addc69604a984c1e224b82f6f8d43117ebe64195ea46ce4029a022d5c2b6f026"
+    },
+    {
+      "path": "finite-fields/unit8-multipartite-reduction-20261215.txt",
+      "bytes": 5912,
+      "sha256": "d8e110d3337110cc6d2d8069720852fee0e2d6c6112bdf70515c36ea543c53c0"
+    },
+    {
       "path": "followup_core.py",
       "bytes": 1599,
       "sha256": "f2062d5cbe92d184b0646a749554d9a97c698fb54d9d5624805f73a22c240abf"
@@ -444,8 +629,8 @@
     },
     {
       "path": "tools/build-release.py",
-      "bytes": 1895,
-      "sha256": "5be172d1e096cfbe0a8d7910c8b45dc62b177c9345e29ebc3fa7bb9dd36a9887"
+      "bytes": 1957,
+      "sha256": "c82a3a2584e0e00463968317ce49e49de0cd2a35c3d1b29648f307bd442c4180"
     },
     {
       "path": "tools/count-eulerian-joint.py",
